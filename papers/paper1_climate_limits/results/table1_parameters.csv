@@ -1,0 +1,75 @@
+field,value,comment
+version,0.1.1,0.1.1: comments revised; no value changed
+rack.t_tcs_max_c,45.0,"rack (TCS) supply limit: ""At the rack, the TCS is designed for a 45°C supply design point"" (NVIDIA2026a, DSX MaxLPS Overview); no public ASHRAE page defines an ""S45"" class"
+rack.dT_ctrl_k,0.5,assumption: control dead band kept below the limit
+rack.dT_tcs_des_k,10.0,"OCP Modular TCS rev 1.0 (2025), App. B: rise of 10 degC for most IT equipment"
+archetypes.A_compact.label,"A, compact",
+archetypes.A_compact.phi_liq,0.93,assumption: liquid share of rack heat
+archetypes.A_compact.cdu_approach_des_k,4.5,"vendor CDU ratings 3 to 5 K at nominal flow (OCP 5, Vertiv 4, CoolIT 5, Google 3)"
+archetypes.A_compact.dc_approach_des_k,8.0,design choice: the standard rating point gives 10 K (Eurovent SC15 under EN 1048; one Kelvion selection at 32 degC air also shows 10 K); case B_catalog_dc
+archetypes.A_compact.dT_fws_des_k,10.0,"assumption of this study (design value, all archetypes)"
+archetypes.A_compact.dT_air_des_k,12.0,"air-side rise, assumption of this study (A 12, B 10, C 8 K)"
+archetypes.A_compact.recirc_des_k,1.5,"assumption: low end of field data (2.8-3.9 K for a bad layout, Gunter and Shipes 1971); case B_recirc_layout"
+archetypes.B_baseline.label,"B, baseline",
+archetypes.B_baseline.phi_liq,0.95,as archetype A: assumption: liquid share of rack heat
+archetypes.B_baseline.cdu_approach_des_k,4.0,"as archetype A: vendor CDU ratings 3 to 5 K at nominal flow (OCP 5, Vertiv 4, CoolIT 5, Google 3)"
+archetypes.B_baseline.dc_approach_des_k,6.0,as archetype A: design choice: the standard rating point gives 10 K (Eurovent SC15 under EN 1048; one Kelvion selection at 32 degC air also shows 10 K); case B_catalog_dc
+archetypes.B_baseline.dT_fws_des_k,10.0,"as archetype A: assumption of this study (design value, all archetypes)"
+archetypes.B_baseline.dT_air_des_k,10.0,"as archetype A: air-side rise, assumption of this study (A 12, B 10, C 8 K)"
+archetypes.B_baseline.recirc_des_k,1.0,"as archetype A: assumption: low end of field data (2.8-3.9 K for a bad layout, Gunter and Shipes 1971); case B_recirc_layout"
+archetypes.C_oversized.label,"C, oversized",
+archetypes.C_oversized.phi_liq,0.96,as archetype A: assumption: liquid share of rack heat
+archetypes.C_oversized.cdu_approach_des_k,3.0,"as archetype A: vendor CDU ratings 3 to 5 K at nominal flow (OCP 5, Vertiv 4, CoolIT 5, Google 3)"
+archetypes.C_oversized.dc_approach_des_k,4.5,as archetype A: design choice: the standard rating point gives 10 K (Eurovent SC15 under EN 1048; one Kelvion selection at 32 degC air also shows 10 K); case B_catalog_dc
+archetypes.C_oversized.dT_fws_des_k,10.0,"as archetype A: assumption of this study (design value, all archetypes)"
+archetypes.C_oversized.dT_air_des_k,8.0,"as archetype A: air-side rise, assumption of this study (A 12, B 10, C 8 K)"
+archetypes.C_oversized.recirc_des_k,0.5,"as archetype A: assumption: low end of field data (2.8-3.9 K for a bad layout, Gunter and Shipes 1971); case B_recirc_layout"
+chain.cdu_hot_side_share_frac,0.5,assumption: plate exchanger with similar fluids on both sides
+chain.cdu_plate_re_exponent,0.7,usual exponent of chevron-plate Nusselt correlations
+chain.dc_beta_air_frac,0.78,"assumption of this study: air side dominant, no sourced percentage; Sobol range"
+chain.dc_foul_share_frac,0.03,assumption
+chain.dc_m_air,0.62,assumption of this study; 0.52-0.59 derived from Wang-Tsai-Lu wavy fins: Sobol range 0.5-0.65
+chain.dc_tube_d_in_m,0.0116,assumption: 1/2-inch copper tube circuits
+chain.dc_tube_v_m_s,1.0,assumption: tube velocity at design flow
+chain.fws_flow_frac,1.0,FWS volume flow relative to the water design: 1 = the pumps keep their volume flow with glycol (assumption; tested at 0.95 and 0.90)
+chain.t_tcs_mean_c,45.0,"property temperature, TCS"
+chain.t_fws_mean_c,45.0,"property temperature, FWS: mean of 40.5 / 50.5 degC at the B ceiling; about 45 degC, an assumption of this study"
+chain.tcs_fluid,"{name: water, mass_fraction: 0.0}",treated water in the rack loop (assumption)
+chain.fws_fluids,,"chosen for this study: water, 35 % EG, 35 % PG (CoolProp mixtures, see fluids.py)"
+chain.fws_fluids.water,"{name: water, mass_fraction: 0.0}",
+chain.fws_fluids.pg35,"{name: pg, mass_fraction: 0.35}",
+chain.fws_fluids.eg35,"{name: eg, mass_fraction: 0.35}",
+fans.p_fan_des_kw_per_mw_th,20.0,assumption: fan power at full speed per MW of heat rejected
+fans.omega_min_frac,0.2,assumption: lowest fan speed ratio
+fans.sound_law_db_per_decade,50.0,fan law L_W ~ 50 log10(N); see references
+curfew.start_local_hour,22,assumption of this study: curfew 22:00-06:00 local time (no rule is modeled)
+curfew.end_local_hour,6,
+curfew.dL_w_db,0.0,baseline: no curfew; sensitivity: 5 and 10 dB
+uhi_classes,,"day / night offsets added to the gridded temperature. Sensitivity only: no review supports these presets (2019 heat wave, 342 European cities: 0.05 K day, 0.47 K night, Venter et al. 2021), and ERA5-Land already holds part of the UHI (Yu et al. 2026)."
+uhi_classes.rural,"{day_k: 0.0, night_k: 0.0}",
+uhi_classes.suburban,"{day_k: 1.0, night_k: 2.0}",
+uhi_classes.dense_urban,"{day_k: 1.8, night_k: 3.5}",
+uhi_day_hours,"[8, 19]","local hours counted as ""day"" for the UHI profile (assumption)"
+adiabatic.ro_misting,"{eps_max: 0.70, airflow_derate_frac: 1.00, k_water: 1.553}",1 / (0.70 * 0.92); eps unsourced; cases at 0.5 and 0.8 in run_hubs EXTRA_CASES
+adiabatic.wetted_pad,"{eps_max: 0.85, airflow_derate_frac: 0.96, k_water: 1.58}","eps 0.85: a 90 mm cellulose pad at 1.0 m/s, 100 mm at about 1.8 m/s (interpolated), 120 mm at 2.5 m/s (FILCEL data sheet); about 200 mm at 1 m/s on the EnergyPlus fit; pads tested in a wind tunnel for greenhouse cooling, 0.64-0.70 (Franco et al. 2014); 0.77-0.86 at 1.0-1.5 m/s (Liao and Chiu 2002); tested 0.70-0.90 (robustness_plant.py); CoC 3: 3/(3-1) + 0.08"
+container.t_indoor_c,27.0,assumption: indoor air set point
+container.ua_env_kw_per_k_per_mw,0.10,assumption: envelope UA per MW_IT (placeholder)
+container.alpha_sol,0.35,white paint (assumption)
+container.h_ext_w_m2k,17.0,exterior film coefficient for sol-air temperature (assumption)
+container.dx_cop,,"COP = max(floor, a - b x - c x^2), x = max(0, T - t0); curve assumed in this study: matches 3.0 at 35 degC, pessimistic above 40 degC against ORNL/TM-2016/513 (2.26 at 46, 1.85 at 52 degC)"
+container.dx_cop.a,4.2,
+container.dx_cop.b,0.068,
+container.dx_cop.c,0.0008,
+container.dx_cop.t0_c,20.0,
+container.dx_cop.floor,1.4,
+pumps.p_pump_kw_per_mw_it,10.0,"assumption: TCS + FWS pumps at design flow, water"
+heat_export.eta_hx_loss_frac,0.98,assumption of this study
+metrics.severe_deficit_f,0.90,"CHP: an hour with f < 0.90 is ""severe"""
+metrics.severe_hours_per_day,4,assumption of this study (CHP): >= 4 day hours with f < 0.90
+metrics.day_start_local_hour,6,"assumption of this study: day 06:00-22:00, night 22:00-06:00"
+metrics.day_end_local_hour,22,
+classes,,topology classes on the P90 warm year (thresholds: assumption of this study)
+classes.class_I,"{aeh_dry_max_h: 5, ptdf_dry_max_pct: 5}",
+classes.class_IIA,"{aeh_ad_max_h: 5, water_max_l_per_mwh: 150, bws_max_frac: 0.40}",
+classes.class_IIIB,"{aeh_ad_min_h: 250, chp_ad_min_days: 5}",
+setpoint.floating_target_c,30.0,FLOATING_EFFICIENCY: fans work to hold the rack supply at this value (assumption)

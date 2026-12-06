@@ -1,0 +1,6 @@
+plotted: 30 hubs (in_paper1), sorted by today's hours
+x axis: log10(1 + hours), ticks labelled in hours; the hours are the AEH of archetype B with water, dry, no pre-cooling, in today's P90 warm year
+open circle: today (the 2000-2025 series, station basis); filled markers: the median of 5 models under the 2036 to 2055 change factors of SSP2-4.5 and SSP5-8.5; line: the range (min to max) of those models
+the same calendar year (today's P90 warm year) is read in every series; it is not the P90 year of the mid-century series
+today's P90 warm year per hub: Dublin 2000, Luleå 2000, Amsterdam 2022, London 2003, Montreal 2018, Zurich 2023, Sydney 2009, Paris 2020, Santiago 2015, São Paulo 2023, Frankfurt 2015, Milan 2023, Querétaro 2025, Columbus 2011, Singapore 2025, Cheyenne / Denver 2006, Tokyo 2024, Johannesburg 2018, Ashburn 2002, Marseille 2022, Johor Bahru 2014, Madrid 2015, Mumbai 2002, Salt Lake City 2003, Cairo 2016, Dallas-Fort Worth 2022, Hyderabad 2003, Phoenix 2023, Riyadh 2010, Dubai / Abu Dhabi 2012
+today's hours equal hub_summary aeh_B_p90_h at every hub

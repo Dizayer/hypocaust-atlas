@@ -1,0 +1,13 @@
+         hub     station                      name  dist_km  elev_m  hub_elev_m   dh_m  hours_2016_2024  coverage_2016_2024
+johannesburg 68262099999             PRETORIA(MET)     11.9  1322.0      1690.0 -368.0             1841               0.023
+johannesburg 68263099999            PRETORIA/IRENE     11.9  1500.0      1690.0 -190.0            36167               0.458
+johannesburg 68264099999            WATERKLOOF AFB     20.1  1505.7      1690.0 -184.0            34353               0.435
+johannesburg 68263599999                  LANSERIA     21.2  1376.8      1690.0 -313.0            74430               0.943
+johannesburg 68361099999 JOHANNESBURG BOT. GARDENS     22.0  1626.0      1690.0  -64.0            19733               0.250
+johannesburg 68269099999            PRETORIA-UNISA     25.8  1439.0      1690.0 -251.0            18666               0.237
+johannesburg 68346399999                      RAND     28.2  1671.2      1690.0  -19.0             4991               0.063
+johannesburg 68264399999                WONDERBOOM     38.5  1248.2      1690.0 -442.0            51154               0.648
+johannesburg 68267499999                   SPRINGS     39.2  1627.6      1690.0  -62.0            28943               0.367
+johannesburg 68363099999                   SPRINGS     39.6  1588.0      1690.0 -102.0            11281               0.143
+johannesburg 68267299999  JOHANNESBURG BARAGWANATH     53.1  1626.0      1690.0  -64.0            53774               0.682
+     olkaria 63737099999                     NAROK     54.6  1890.0         NaN    NaN             9726               0.123

@@ -1,0 +1,5 @@
+method,hubs,yearmax_bias_k,yearmax_bias_worst_k,yearmax_mae_k,hot99_bias_k,hours_abs_err_mean
+qm100,30,-0.495,-2.223,0.847,-0.572,131.267
+qm_max,30,-0.337,-2.031,0.831,-0.522,132.333
+qm_tail,30,-0.432,-1.836,0.854,-0.551,131.933
+raw,30,-1.657,-3.825,1.729,-1.619,261.533

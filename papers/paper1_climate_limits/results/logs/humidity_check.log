@@ -1,0 +1,40 @@
+.\papers\paper1_climate_limits\humidity_check.py:128: Pandas4Warning: Setting a new column on a DataFrame with a MultiIndex using a key that is not a full-length tuple is deprecated and will raise in a future version. Use a full-length tuple key instead.
+  piv["pad_station"] = df[df.variant == "raw"].set_index("hub")["pad_hours_per_year_station"].round(1)
+          hubs  wb_yearmax_bias_k  wb_yearmax_worst_k  wb_hot99_bias_k  td_hot99_bias_k  pad_err_mean  pad_abs_err_mean
+variant                                                                                                                
+raw         30              -0.65               -3.46            -1.17            -1.37         -0.22              0.22
+t_and_td    30              -0.13               -2.84            -0.80            -1.25         -0.20              0.20
+t_only      30              -0.33               -3.13            -0.89            -1.37         -0.22              0.22
+             wb_yearmax_bias_k                 pad_hours_per_year                 pad_station
+variant                    raw t_and_td t_only                raw t_and_td t_only            
+hub                                                                                          
+amsterdam                  0.0      0.1    0.3                0.0      0.0    0.0         0.0
+ashburn                    0.2     -0.4    0.2                0.0      0.0    0.0         0.0
+cairo                     -3.5     -1.0   -3.1                0.0      0.0    0.0         0.0
+cheyenne                  -0.6     -0.5   -0.5                0.0      0.0    0.0         0.0
+columbus                  -1.0     -0.4   -0.5                0.0      0.0    0.0         0.0
+dallas                     0.1     -0.1    0.2                0.0      0.0    0.0         0.0
+dubai                     -1.6     -0.5   -1.3                0.2      0.8    0.0         6.8
+dublin                    -0.7     -0.1   -0.5                0.0      0.0    0.0         0.0
+frankfurt                  0.3      0.7    0.7                0.0      0.0    0.0         0.0
+hyderabad                 -2.1      0.4   -1.7                0.0      0.0    0.0         0.0
+johannesburg              -0.7      0.4   -0.5                0.0      0.0    0.0         0.0
+johor                     -1.4      0.4   -0.6                0.0      0.0    0.0         0.0
+london                     0.4      1.2    1.2                0.0      0.0    0.0         0.0
+lulea                     -0.8     -0.7   -0.7                0.0      0.0    0.0         0.0
+madrid                    -0.9      0.0   -0.7                0.0      0.0    0.0         0.0
+marseille                 -0.9     -0.5   -0.1                0.0      0.0    0.0         0.0
+milan                      0.0      0.4    0.4                0.0      0.0    0.0         0.0
+montreal                  -0.8     -0.4   -0.6                0.0      0.0    0.0         0.0
+mumbai                    -1.7     -0.3   -1.4                0.0      0.0    0.0         0.0
+paris                      0.2      0.1    0.4                0.0      0.0    0.0         0.0
+phoenix                    1.2      0.5    1.5                0.0      0.0    0.0         0.0
+queretaro                 -1.3     -0.8   -1.1                0.0      0.0    0.0         0.0
+riyadh                    -0.8      0.9   -0.6                0.0      0.0    0.0         0.0
+saltlake                   0.3     -0.6    0.6                0.0      0.0    0.0         0.0
+santiago                   0.3      0.1    0.7                0.0      0.0    0.0         0.0
+saopaulo                   0.1     -0.4    0.3                0.0      0.0    0.0         0.0
+singapore                 -0.7      0.5    0.3                0.0      0.0    0.0         0.0
+sydney                    -2.2     -2.8   -2.5                0.0      0.0    0.0         0.0
+tokyo                     -0.4      0.2   -0.2                0.0      0.0    0.0         0.0
+zurich                    -0.4      0.0    0.1                0.0      0.0    0.0         0.0

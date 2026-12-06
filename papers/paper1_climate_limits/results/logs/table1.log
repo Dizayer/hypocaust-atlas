@@ -1,0 +1,20 @@
+74 rows; 19 without a comment:
+4       archetypes.A_compact.label
+11     archetypes.B_baseline.label
+18    archetypes.C_oversized.label
+37          chain.fws_fluids.water
+38           chain.fws_fluids.pg35
+39           chain.fws_fluids.eg35
+44           curfew.end_local_hour
+47               uhi_classes.rural
+48            uhi_classes.suburban
+49         uhi_classes.dense_urban
+58              container.dx_cop.a
+59              container.dx_cop.b
+60              container.dx_cop.c
+61           container.dx_cop.t0_c
+62          container.dx_cop.floor
+68      metrics.day_end_local_hour
+70                 classes.class_I
+71               classes.class_IIA
+72              classes.class_IIIB

@@ -1,0 +1,51 @@
+# Benchmark sites of the Hypocaust Atlas.
+# 30 hubs of this study's site list (Phase 1) + 4 sites that only Phase 3 needs.
+# 30 + 4 = 34 unique points. Ile-de-France (Phase 3) uses the Paris point.
+# lat/lon are from this study's site list (decimal degrees, south and west negative). elev_m_blueprint is the
+# site list's elevation, chosen for this study. It ranks the candidate weather stations (pipelines/isd_stations.py),
+# sets the height differences between Johannesburg and its candidate stations given in Section 3.3
+# (papers/paper1_climate_limits/station_candidates.py), gives the hub height in the station tests of Section 6.9
+# (papers/paper1_climate_limits/robustness_stations.py) and is the height that Section 7.1 compares with
+# Johannesburg's station and grid cell (checked in papers/paper1_climate_limits/claims.py),
+# but the plant model does not use it: the model uses the surface pressure of the weather data
+# and the elevation of the weather grid cell, recorded at extraction time.
+# koppen_blueprint is the site list's Koppen code, chosen for this study and kept for reference only: the code loads it, and no result uses it.
+hubs:
+  - {id: lulea,        name: "Luleå",                         region: "N. Europe",  lat: 65.58, lon: 22.15,   elev_m_blueprint: 17,   koppen_blueprint: Dfc, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: dublin,       name: "Dublin (Grange Castle)",        region: "NW. Europe", lat: 53.31, lon: -6.41,   elev_m_blueprint: 75,   koppen_blueprint: Cfb, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: london,       name: "London (Slough)",               region: "NW. Europe", lat: 51.52, lon: -0.61,   elev_m_blueprint: 32,   koppen_blueprint: Cfb, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: amsterdam,    name: "Amsterdam (Haarlemmermeer)",    region: "W. Europe",  lat: 52.30, lon: 4.76,    elev_m_blueprint: -4,   koppen_blueprint: Cfb, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: paris,        name: "Paris (Saint-Denis)",           region: "W. Europe",  lat: 48.93, lon: 2.35,    elev_m_blueprint: 38,   koppen_blueprint: Cfb, in_paper1: true, in_paper2: true, in_paper3: true}
+  - {id: frankfurt,    name: "Frankfurt (Sossenheim)",        region: "C. Europe",  lat: 50.12, lon: 8.56,    elev_m_blueprint: 112,  koppen_blueprint: Cfb, in_paper1: true, in_paper2: true, in_paper3: true}
+  - {id: zurich,       name: "Zurich (Glattbrugg)",           region: "C. Europe",  lat: 47.43, lon: 8.56,    elev_m_blueprint: 430,  koppen_blueprint: Cfb, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: milan,        name: "Milan (Settimo Milanese)",      region: "S. Europe",  lat: 45.48, lon: 9.05,    elev_m_blueprint: 135,  koppen_blueprint: Cfa, in_paper1: true, in_paper2: true, in_paper3: true}
+  - {id: madrid,       name: "Madrid (Alcobendas)",           region: "S. Europe",  lat: 40.54, lon: -3.63,   elev_m_blueprint: 670,  koppen_blueprint: Csa, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: marseille,    name: "Marseille (port)",              region: "S. Europe",  lat: 43.31, lon: 5.37,    elev_m_blueprint: 15,   koppen_blueprint: Csa, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: ashburn,      name: "Ashburn (Data Center Alley)",   region: "E. USA",     lat: 39.04, lon: -77.49,  elev_m_blueprint: 90,   koppen_blueprint: Cfa, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: columbus,     name: "Columbus (New Albany)",         region: "Midwest USA", lat: 40.08, lon: -82.81, elev_m_blueprint: 315,  koppen_blueprint: Dfa, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: dallas,       name: "Dallas-Fort Worth",             region: "S. USA",     lat: 32.90, lon: -97.04,  elev_m_blueprint: 175,  koppen_blueprint: Cfa, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: phoenix,      name: "Phoenix (Mesa/Goodyear)",       region: "SW. USA",    lat: 33.43, lon: -112.01, elev_m_blueprint: 340,  koppen_blueprint: BWh, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: saltlake,     name: "Salt Lake City",                region: "W. USA",     lat: 40.78, lon: -111.98, elev_m_blueprint: 1290, koppen_blueprint: BSk, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: cheyenne,     name: "Cheyenne / Denver corridor",    region: "W. USA",     lat: 41.15, lon: -104.81, elev_m_blueprint: 1850, koppen_blueprint: BSk, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: montreal,     name: "Montreal",                      region: "E. Canada",  lat: 45.47, lon: -73.74,  elev_m_blueprint: 36,   koppen_blueprint: Dfb, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: queretaro,    name: "Querétaro",                     region: "Mexico",     lat: 20.62, lon: -100.40, elev_m_blueprint: 1820, koppen_blueprint: BSh, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: santiago,     name: "Santiago (Quilicura)",          region: "Chile",      lat: -33.36, lon: -70.73, elev_m_blueprint: 495,  koppen_blueprint: Csb, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: saopaulo,     name: "São Paulo (Barueri)",           region: "Brazil",     lat: -23.51, lon: -46.88, elev_m_blueprint: 730,  koppen_blueprint: Cfa, in_paper1: true, in_paper2: true, in_paper3: true}
+  - {id: riyadh,       name: "Riyadh",                        region: "Saudi Arabia", lat: 24.71, lon: 46.68, elev_m_blueprint: 612,  koppen_blueprint: BWh, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: dubai,        name: "Dubai / Abu Dhabi",             region: "UAE",        lat: 25.25, lon: 55.36,   elev_m_blueprint: 10,   koppen_blueprint: BWh, in_paper1: true, in_paper2: true, in_paper3: true}
+  - {id: cairo,        name: "Cairo (New Administrative Capital)", region: "Egypt", lat: 30.01, lon: 31.74,  elev_m_blueprint: 250,  koppen_blueprint: BWh, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: johannesburg, name: "Johannesburg (Midrand)",        region: "South Africa", lat: -25.99, lon: 28.13, elev_m_blueprint: 1690, koppen_blueprint: Cwb, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: mumbai,       name: "Mumbai (Navi Mumbai)",          region: "India",      lat: 19.03, lon: 73.03,   elev_m_blueprint: 12,   koppen_blueprint: Aw,  in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: hyderabad,    name: "Hyderabad",                     region: "India",      lat: 17.44, lon: 78.38,   elev_m_blueprint: 540,  koppen_blueprint: BSh, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: singapore,    name: "Singapore (Jurong/Tuas)",       region: "SE. Asia",   lat: 1.32,  lon: 103.70,  elev_m_blueprint: 15,   koppen_blueprint: Af,  in_paper1: true, in_paper2: true, in_paper3: true,
+                  era5land_lat: 1.4, era5land_lon: 103.7, era5land_note: "the hub cell (1.3 N 103.7 E) is 41 % land and ERA5-Land holds no data there; rule: nearest cell with land fraction >= 0.85 (1.4 N 103.7 E, 0.85 land, 8.9 km)",
+                  station_first_year: 2019, station_note: "Seletar's afternoon temperatures fall by 0.8 degC against Changi and 0.6 degC against Paya Lebar between August 2018 and January 2019 (papers/paper1_climate_limits/seletar_step.py); only 2019 onwards is used"}
+  - {id: johor,        name: "Johor Bahru (Sedenak)",         region: "Malaysia",   lat: 1.65,  lon: 103.60,  elev_m_blueprint: 45,   koppen_blueprint: Af,  in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: tokyo,        name: "Tokyo (Inzai)",                 region: "Japan",      lat: 35.80, lon: 140.15,  elev_m_blueprint: 25,   koppen_blueprint: Cfa, in_paper1: true, in_paper2: true, in_paper3: false}
+  - {id: sydney,       name: "Sydney (Macquarie Park)",       region: "Australia",  lat: -33.78, lon: 151.12, elev_m_blueprint: 65,   koppen_blueprint: Cfa, in_paper1: true, in_paper2: true, in_paper3: false}
+  # Phase 3 only (extracted now so Phase 3 needs no new weather run).
+  - {id: stockholm,    name: "Stockholm",                     region: "N. Europe",  lat: 59.33, lon: 18.07,   elev_m_blueprint: null, koppen_blueprint: Dfb, in_paper1: false, in_paper2: false, in_paper3: true}
+  - {id: southholland, name: "South Holland greenhouse belt (Westland)", region: "W. Europe", lat: 52.00, lon: 4.20, elev_m_blueprint: null, koppen_blueprint: Cfb, in_paper1: false, in_paper2: false, in_paper3: true}
+  - {id: chicago,      name: "Chicago industrial corridor",   region: "Midwest USA", lat: 41.88, lon: -87.63, elev_m_blueprint: null, koppen_blueprint: Dfa, in_paper1: false, in_paper2: false, in_paper3: true,
+                  era5land_lat: 41.9, era5land_lon: -87.7, era5land_note: "the hub cell (41.9 N 87.6 W) is 42 % land (Lake Michigan); rule: nearest cell with land fraction >= 0.85 (41.9 N 87.7 W, 0.86 land, 6.2 km)"}
+  - {id: olkaria,      name: "Olkaria / Naivasha",            region: "Kenya",      lat: -0.89, lon: 36.26,   elev_m_blueprint: null, koppen_blueprint: null, in_paper1: false, in_paper2: false, in_paper3: true}

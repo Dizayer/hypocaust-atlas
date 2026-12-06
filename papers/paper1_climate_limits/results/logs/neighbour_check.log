@@ -1,0 +1,96 @@
+lulea 02186099999
+dublin 03967099999
+london 03772099999
+amsterdam 06240099999
+paris 07150099999
+frankfurt 10637099999
+zurich 06670099999
+milan 16080099999
+madrid 08221099999
+marseille 07650099999
+ashburn 72403093738
+columbus 72428014821
+dallas 72259003927
+phoenix 72278023183
+saltlake 72572024127
+cheyenne 72564024018
+montreal 71627094792
+queretaro 76625099999
+santiago 85574099999
+saopaulo 83780099999
+riyadh 40437099999
+dubai 41194099999
+cairo 62366099999
+johannesburg 68263099999
+mumbai 43003099999
+hyderabad 43128099999
+singapore 48699099999
+johor 48679099999
+tokyo 47727099999
+sydney 94768099999
+stockholm 02484099999
+southholland 06330099999
+chicago 72534014819
+         hub        role                         station_name                             neighbour_name  dist_km  hours_h1  hours_h2    step_c  sd_yearly_c  yearly_min_c  yearly_max_c  max_year_jump_c  max_year_jump_year
+    saltlake        used SALT LAKE CITY INTERNATIONAL AIRPORT                     OGDEN-HINCKLEY AIRPORT     47.2    9126.0    7287.0 -0.946840     0.655880      0.018472      1.671178        -1.191445              2020.0
+    columbus        used  PORT COLUMBUS INTERNATIONAL AIRPORT                 OHIO STATE UNIVERSITY ARPT     19.7    9118.0    7289.0 -0.824585     0.487123     -0.511655      0.693479         0.656556              2017.0
+     ashburn        used   WASHINGTON DULLES INTERNATIONAL AP                 LESSBURG EXECUTIVE AIRPORT     18.6    9024.0    7233.0  0.695301     0.651186     -0.507937      1.246031         0.875517              2020.0
+     ashburn passed_over           LESSBURG EXECUTIVE AIRPORT         WASHINGTON DULLES INTERNATIONAL AP     18.6    9024.0    7233.0 -0.695301     0.651186     -1.246031      0.507937        -0.875517              2020.0
+   hyderabad        used    BEGUMPET AIRPORT / HYDERABAD INTL HYDERABAD INTL AIRPORT / RAJIV GANDHI INTL     24.8    8108.0    6756.0 -0.622723     0.623839     -0.986827      0.916239         0.812316              2023.0
+     phoenix        used      PHOENIX SKY HARBOR INTL AIRPORT                 GLENDALE MUNICIPAL AIRPORT     29.1    8759.0    6853.0  0.596614     0.384992      0.058469      1.109698         0.468534              2023.0
+johannesburg        used                       PRETORIA/IRENE                                   LANSERIA     28.6    2041.0    3912.0 -0.471690     0.406484     -0.398237      0.670112        -0.594864              2019.0
+       johor        used           SULTAN ISMAIL / SENAI INTL                                    SELETAR     33.2    9037.0    7177.0  0.464727     0.345230     -0.563053      0.513326         0.319759              2018.0
+      sydney        used            SYDNEY (OBSERVATORY HILL)   SYDNEY OLYMPIC PARK AWS (ARCHERY CENTRE)     12.4    5656.0    7058.0  0.458626     0.311254     -0.982705     -0.088511        -0.490336              2023.0
+   singapore        used                              SELETAR                      SINGAPORE CHANGI INTL     15.9    9064.0    7191.0 -0.457187     0.396202      0.097851      1.154415        -0.602806              2018.0
+    saopaulo        used     CONGONHAS DEPUTADO FREITAS NOBRE                             CAMPO DE MARTE     13.2    7784.0    7049.0  0.455916     0.297479     -1.050353     -0.222280         0.336452              2023.0
+       lulea        used                       KALLAX / LULEA                                  RODKALLEN     28.0    8826.0    3729.0  0.453013     0.414479      0.085218      1.200549         1.026218              2022.0
+      sydney        used            SYDNEY (OBSERVATORY HILL)                                SYDNEY INTL     10.9    5784.0    7090.0  0.446629     0.262425     -0.304132      0.393345         0.447787              2021.0
+       johor        used           SULTAN ISMAIL / SENAI INTL                                 PAYA LEBAR     41.1    9039.0    7166.0  0.384404     0.247022     -0.737922      0.066152         0.415082              2020.0
+       lulea        used                       KALLAX / LULEA                                      BODEN     37.7    8862.0    3729.0 -0.345339     0.297910     -0.900206     -0.117096        -0.533602              2022.0
+     ashburn        used   WASHINGTON DULLES INTERNATIONAL AP    GAITHERSBURG MONTGOMERY COUNTY AIR PARK     35.4    8666.0    6825.0  0.343271     0.260553      0.449805      1.231833        -0.390842              2017.0
+     chicago passed_over                     NORTHERLY ISLAND                                    CHICAGO     18.4    6173.0    5786.0 -0.323713     0.310216      0.023913      0.886059        -0.611220              2023.0
+     ashburn passed_over           LESSBURG EXECUTIVE AIRPORT    GAITHERSBURG MONTGOMERY COUNTY AIR PARK     35.2    8578.0    6774.0 -0.317646     0.621661     -0.594974      1.425849        -0.865791              2020.0
+       dubai        used                           DUBAI INTL                               SHARJAH INTL     17.4    9025.0    6238.0  0.317156     0.278850     -0.644660      0.117667        -0.741337              2020.0
+       dubai        used                           DUBAI INTL                    AL MAKTOUM INTL AIRPORT     45.4    9036.0    7091.0  0.286483     0.269315     -1.199279     -0.361353         0.606806              2019.0
+    cheyenne        used                     CHEYENNE AIRPORT              FRANCIS E WARREN AFB HELIPORT      5.7    8673.0    6336.0 -0.261572     0.224737     -0.412002      0.381071        -0.466576              2024.0
+      madrid        used         ADOLFO SUAREZ MADRID BARAJAS                              MADRID RETIRO     13.0    4705.0    1775.0 -0.243544     0.291310      0.521880      1.144605         0.541375              2019.0
+    santiago        used           ARTURO MERINO BENITEZ INTL                              QUINTA NORMAL     10.5    2320.0    3801.0 -0.202101     0.160628     -0.520000     -0.073939         0.249300              2018.0
+      dallas        used     DALLAS/FT WORTH INTERNATIONAL AP                            ADDISON AIRPORT     19.1    8789.0    7014.0 -0.190429     0.351260      0.037443      1.220575         0.523328              2017.0
+    saopaulo        used     CONGONHAS DEPUTADO FREITAS NOBRE         GUARULHOS GOV ANDRE FRANCO MONTORO     28.7    9035.0    7088.0 -0.175097     0.125582     -1.122838     -0.730846         0.273571              2023.0
+       tokyo        used                            SHIMOFUSA                                NARITA INTL     34.0    9028.0    6991.0 -0.152949     0.155523      0.276056      0.781095         0.380429              2019.0
+     chicago passed_over                     NORTHERLY ISLAND                   CHICAGO MIDWAY INTL ARPT     14.5    6462.0    6025.0 -0.146707     0.360640     -2.665198     -1.531793         1.133405              2023.0
+     chicago        used             CHICAGO MIDWAY INTL ARPT                           NORTHERLY ISLAND     14.5    6462.0    6025.0  0.146707     0.360640      1.531793      2.665198        -1.133405              2023.0
+       milan        used                        MILANO LINATE                                     CAMERI     48.3    6270.0    4937.0 -0.127859     0.184298      0.120938      0.807064        -0.534301              2017.0
+   stockholm        used              STOCKHOLM/OBSERVATORIET                                     BROMMA      7.1    8958.0    3911.0  0.122164     0.072127      0.101550      0.291775         0.134715              2021.0
+      dallas        used     DALLAS/FT WORTH INTERNATIONAL AP            GRAND PRAIRIE MUNICIPAL AIRPORT     22.1    8802.0    6888.0 -0.120101     0.308079      0.091317      1.051486        -0.667506              2018.0
+      london        used                      LONDON HEATHROW                                FARNBOROUGH     31.3    9106.0    7124.0 -0.110088     0.083304      0.648081      0.925977        -0.157409              2020.0
+   frankfurt        used                       FRANKFURT MAIN                              WIESBADEN AAF     15.8    8977.0    6991.0  0.109334     0.120483      0.222315      0.613447        -0.350125              2024.0
+     phoenix        used      PHOENIX SKY HARBOR INTL AIRPORT                 CHANDLER MUNICIPAL AIRPORT     25.0    8652.0    6829.0  0.107609     0.289089      0.140261      1.139338         0.572897              2023.0
+      london        used                      LONDON HEATHROW                                   NORTHOLT      8.9    9109.0    7180.0 -0.100559     0.059913      0.159528      0.316164        -0.123646              2021.0
+southholland        used                     HOEK VAN HOLLAND                                  ROTTERDAM     23.3    9069.0    7145.0 -0.100156     0.190603     -0.783250     -0.118157        -0.665093              2018.0
+       paris        used                           LE BOURGET                           PARIS-MONTSOURIS     18.7    8748.0    7016.0  0.097501     0.097739     -0.397516     -0.126394         0.225284              2022.0
+    columbus        used  PORT COLUMBUS INTERNATIONAL AIRPORT                       NEWARK-HEATH AIRPORT     35.5    9051.0    6893.0 -0.094419     0.390305     -0.647345      0.341470         0.749863              2023.0
+       paris        used                           LE BOURGET                          CHARLES DE GAULLE      9.3    8857.0    7068.0  0.094112     0.086963      0.122572      0.346997         0.161780              2018.0
+       milan        used                        MILANO LINATE                                   MALPENSA     47.5    8778.0    7175.0 -0.082190     0.192352     -0.187857      0.417276         0.605133              2023.0
+      zurich        used                               ZURICH                          ZUERICH-AFFOLTERN      4.3    9078.0    6720.0  0.076841     0.066557     -0.008916      0.153065        -0.147093              2019.0
+   singapore        used                              SELETAR                                 PAYA LEBAR      7.9    9060.0    7174.0 -0.073651     0.252183     -0.782561      0.025953        -0.531728              2019.0
+       tokyo        used                            SHIMOFUSA                                      CHIBA     23.5    8836.0    6300.0 -0.066253     0.175294     -0.295909      0.261730        -0.269552              2021.0
+      zurich        used                               ZURICH                                  DUBENDORF     10.5    8701.0    7081.0  0.063044     0.064541     -0.060452      0.154335        -0.139932              2019.0
+   marseille        used                   MARSEILLE PROVENCE                          SALON DE PROVENCE     20.7    9005.0    7087.0 -0.049869     0.164251     -0.122424      0.311093        -0.433516              2023.0
+    cheyenne        used                     CHEYENNE AIRPORT                                 NUNN 7 NNE     39.3    9071.0    7248.0  0.048258     0.154099     -1.836429     -1.272219         0.358204              2019.0
+    montreal        used                 MONTREAL/TRUDEAU INT                STE ANNE DE BELLEVUE 1  QUE     15.4    8968.0    6973.0  0.040672     0.066627      0.155006      0.375694         0.139053              2019.0
+    saltlake        used SALT LAKE CITY INTERNATIONAL AIRPORT               BOLINDER FIELD TOOELE VALLEY     37.0    8715.0    7078.0 -0.039293     0.202371      1.205614      1.790909         0.585295              2022.0
+    montreal        used                 MONTREAL/TRUDEAU INT   MONTREAL/PIERRE ELLIOTT TRUDEAU INTL  QU      0.0    3603.0    3942.0  0.035953     0.047988     -0.099723      0.056033         0.148444              2024.0
+     chicago        used             CHICAGO MIDWAY INTL ARPT                                    CHICAGO     32.0    6944.0    6806.0 -0.032653     0.232529      2.403396      3.184451         0.567683              2022.0
+      dublin        used                             CASEMENT                                     DUBLIN     17.9    9109.0    7175.0 -0.008642     0.059877      0.048191      0.237253         0.167719              2018.0
+   amsterdam        used                             SCHIPHOL                                   IJMUIDEN     22.1       0.0       0.0       NaN          NaN           NaN           NaN              NaN                 NaN
+   amsterdam        used                             SCHIPHOL                                     IJMOND     24.3       0.0       0.0       NaN          NaN           NaN           NaN              NaN                 NaN
+      madrid        used         ADOLFO SUAREZ MADRID BARAJAS                    MADRID/C. UNIVERSITARIA     13.6    4255.0     520.0       NaN          NaN           NaN           NaN              NaN                 NaN
+   marseille        used                   MARSEILLE PROVENCE                               CAP COURONNE     17.5       0.0       0.0       NaN          NaN           NaN           NaN              NaN                 NaN
+johannesburg        used                       PRETORIA/IRENE                  JOHANNESBURG BOT. GARDENS     33.9    1408.0    1004.0       NaN          NaN           NaN           NaN              NaN                 NaN
+johannesburg        used                       PRETORIA/IRENE                                       RAND     37.4     213.0     397.0       NaN          NaN           NaN           NaN              NaN                 NaN
+      mumbai        used     CHHATRAPATI SHIVAJI MAHARAJ INTL                            BOMBAY / COLABA     21.7      32.0     339.0       NaN          NaN           NaN           NaN              NaN                 NaN
+      mumbai        used     CHHATRAPATI SHIVAJI MAHARAJ INTL                                     ALIBAG     50.7       4.0       3.0       NaN          NaN           NaN           NaN              NaN                 NaN
+      sydney        used            SYDNEY (OBSERVATORY HILL)                           PARRAMATTA NORTH     17.8       0.0       0.0       NaN          NaN           NaN           NaN              NaN                 NaN
+   stockholm        used              STOCKHOLM/OBSERVATORIET                                  STOCKHOLM      0.0    1287.0       0.0       NaN          NaN           NaN           NaN              NaN                 NaN
+southholland        used                     HOEK VAN HOLLAND                    ROTTERDAM GEULHAVEN AWS     17.5       0.0       0.0       NaN          NaN           NaN           NaN              NaN                 NaN

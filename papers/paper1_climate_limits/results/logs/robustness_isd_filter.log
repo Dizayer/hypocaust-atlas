@@ -1,0 +1,292 @@
+132 tasks, 5 workers
+   26 s  lulea         baseline               B I      R I      AEH      0 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   26 s  lulea         keep_suspect           B I      R I      AEH      0 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   26 s  lulea         outlier_rule           B I      R I      AEH      0 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   26 s  lulea         keep_suspect_outlier   B I      R I      AEH      0 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   26 s  dublin        baseline               B I      R I      AEH      0 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   45 s  dublin        keep_suspect           B I      R I      AEH      0 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   46 s  dublin        outlier_rule           B I      R I      AEH      0 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   47 s  dublin        keep_suspect_outlier   B I      R I      AEH      0 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   48 s  london        baseline               B II-B   R II-B   AEH      8 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   49 s  london        keep_suspect           B II-B   R II-B   AEH      8 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   66 s  london        outlier_rule           B II-B   R II-B   AEH      8 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   68 s  london        keep_suspect_outlier   B II-B   R II-B   AEH      8 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   69 s  amsterdam     baseline               B II-A   R II-A   AEH      5 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   70 s  amsterdam     keep_suspect           B II-A   R II-A   AEH      5 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   70 s  amsterdam     outlier_rule           B II-A   R II-A   AEH      5 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   88 s  amsterdam     keep_suspect_outlier   B II-A   R II-A   AEH      5 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   90 s  paris         baseline               B II-A   R II-A   AEH     53 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   90 s  paris         keep_suspect           B II-A   R II-A   AEH     53 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   92 s  paris         outlier_rule           B II-A   R II-A   AEH     53 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+   92 s  paris         keep_suspect_outlier   B II-A   R II-A   AEH     53 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  109 s  frankfurt     baseline               B II-B   R II-B   AEH     74 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  110 s  frankfurt     keep_suspect           B II-B   R II-B   AEH     74 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  111 s  frankfurt     outlier_rule           B II-B   R II-B   AEH     74 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  112 s  frankfurt     keep_suspect_outlier   B II-B   R II-B   AEH     74 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  113 s  zurich        baseline               B II-A   R II-A   AEH     34 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  130 s  zurich        keep_suspect           B II-A   R II-A   AEH     34 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  131 s  zurich        outlier_rule           B II-A   R II-A   AEH     34 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  132 s  zurich        keep_suspect_outlier   B II-A   R II-A   AEH     34 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  132 s  milan         baseline               B II-A   R II-A   AEH     89 h  obs 2016 2017 2018 2020 2021 2022 2023 2024
+  133 s  milan         keep_suspect           B II-A   R II-A   AEH     89 h  obs 2016 2017 2018 2020 2021 2022 2023 2024
+  150 s  milan         outlier_rule           B II-A   R II-A   AEH     89 h  obs 2016 2017 2018 2020 2021 2022 2023 2024
+  151 s  milan         keep_suspect_outlier   B II-A   R II-A   AEH     89 h  obs 2016 2017 2018 2020 2021 2022 2023 2024
+  153 s  madrid        baseline               B II-B   R II-B   AEH    437 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  154 s  madrid        keep_suspect           B II-B   R II-B   AEH    437 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  155 s  madrid        outlier_rule           B II-B   R II-B   AEH    437 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  172 s  madrid        keep_suspect_outlier   B II-B   R II-B   AEH    437 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  173 s  marseille     baseline               B II-B   R II-B   AEH    151 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  175 s  marseille     keep_suspect           B II-B   R II-B   AEH    151 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  175 s  marseille     outlier_rule           B II-B   R II-B   AEH    151 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  176 s  marseille     keep_suspect_outlier   B II-B   R II-B   AEH    151 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  193 s  ashburn       baseline               B II-A   R II-A   AEH    149 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  193 s  ashburn       keep_suspect           B II-A   R II-A   AEH    149 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  195 s  ashburn       outlier_rule           B II-A   R II-A   AEH    149 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  196 s  ashburn       keep_suspect_outlier   B II-A   R II-A   AEH    149 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  197 s  columbus      baseline               B II-A   R II-A   AEH    101 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  213 s  columbus      keep_suspect           B II-A   R II-A   AEH    101 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  214 s  columbus      outlier_rule           B II-A   R II-A   AEH    101 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  216 s  columbus      keep_suspect_outlier   B II-A   R II-A   AEH    101 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  217 s  dallas        baseline               B II-B   R II-B   AEH    910 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  217 s  dallas        keep_suspect           B II-B   R II-B   AEH    910 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  234 s  dallas        outlier_rule           B II-B   R II-B   AEH    910 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  234 s  dallas        keep_suspect_outlier   B II-B   R II-B   AEH    910 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  236 s  phoenix       baseline               B II-B   R II-B   AEH   2197 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  237 s  phoenix       keep_suspect           B II-B   R II-B   AEH   2196 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  238 s  phoenix       outlier_rule           B II-B   R II-B   AEH   2197 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  254 s  phoenix       keep_suspect_outlier   B II-B   R II-B   AEH   2196 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  254 s  saltlake      baseline               B II-B   R II-B   AEH    555 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  256 s  saltlake      keep_suspect           B II-B   R II-B   AEH    555 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  258 s  saltlake      outlier_rule           B II-B   R II-B   AEH    555 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  258 s  saltlake      keep_suspect_outlier   B II-B   R II-B   AEH    555 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  275 s  cheyenne      baseline               B II-B   R II-B   AEH    121 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  275 s  cheyenne      keep_suspect           B II-B   R II-B   AEH    122 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  276 s  cheyenne      outlier_rule           B II-B   R II-B   AEH    121 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  278 s  cheyenne      keep_suspect_outlier   B II-B   R II-B   AEH    122 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  279 s  montreal      baseline               B II-A   R II-A   AEH     11 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  295 s  montreal      keep_suspect           B II-A   R II-A   AEH     10 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  295 s  montreal      outlier_rule           B II-A   R II-A   AEH     11 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  296 s  montreal      keep_suspect_outlier   B II-A   R II-A   AEH     10 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  297 s  queretaro     baseline               B II-B   R II-B   AEH     96 h  obs 2019 2020 2021 2022 2023 2024
+  297 s  queretaro     keep_suspect           B II-B   R II-B   AEH     96 h  obs 2019 2020 2021 2022 2023 2024
+  312 s  queretaro     outlier_rule           B II-B   R II-B   AEH     96 h  obs 2019 2020 2021 2022 2023 2024
+  313 s  queretaro     keep_suspect_outlier   B II-B   R II-B   AEH     96 h  obs 2019 2020 2021 2022 2023 2024
+  316 s  santiago      baseline               B II-B   R II-B   AEH     55 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  316 s  santiago      keep_suspect           B II-B   R II-B   AEH     55 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  317 s  santiago      outlier_rule           B II-B   R II-B   AEH     55 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  332 s  santiago      keep_suspect_outlier   B II-B   R II-B   AEH     55 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  333 s  saopaulo      baseline               B II-A   R II-A   AEH     67 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  336 s  saopaulo      keep_suspect           B II-A   R II-A   AEH     48 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  336 s  saopaulo      outlier_rule           B II-A   R II-A   AEH     67 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  336 s  saopaulo      keep_suspect_outlier   B II-A   R II-A   AEH     48 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  352 s  riyadh        baseline               B II-B   R II-B   AEH   2780 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  353 s  riyadh        keep_suspect           B II-B   R II-B   AEH   2780 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  355 s  riyadh        outlier_rule           B II-B   R II-B   AEH   2780 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  356 s  riyadh        keep_suspect_outlier   B II-B   R II-B   AEH   2780 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  357 s  dubai         baseline               B II-B   R II-B   AEH   2938 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  372 s  dubai         keep_suspect           B III-A  R III-A  AEH   2938 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  372 s  dubai         outlier_rule           B II-B   R II-B   AEH   2938 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  375 s  dubai         keep_suspect_outlier   B III-A  R III-A  AEH   2938 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  376 s  cairo         baseline               B II-B   R II-B   AEH    764 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  376 s  cairo         keep_suspect           B II-B   R II-B   AEH    765 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  392 s  cairo         outlier_rule           B II-B   R II-B   AEH    764 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  392 s  cairo         keep_suspect_outlier   B II-B   R II-B   AEH    765 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  392 s  johannesburg  baseline               B II-B   R II-B   AEH    135 h  obs 
+  392 s  johannesburg  keep_suspect           B II-B   R II-B   AEH    135 h  obs 
+  392 s  johannesburg  outlier_rule           B II-B   R II-B   AEH    135 h  obs 
+  402 s  johannesburg  keep_suspect_outlier   B II-B   R II-B   AEH    135 h  obs 
+  411 s  mumbai        baseline               B II-A   R II-A   AEH    542 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  411 s  mumbai        keep_suspect           B II-A   R II-A   AEH    542 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  412 s  mumbai        outlier_rule           B II-A   R II-A   AEH    542 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  413 s  mumbai        keep_suspect_outlier   B II-A   R II-A   AEH    542 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  418 s  hyderabad     baseline               B II-B   R II-B   AEH   1114 h  obs 
+  426 s  hyderabad     keep_suspect           B II-B   R II-B   AEH   1110 h  obs 
+  426 s  hyderabad     outlier_rule           B II-B   R II-B   AEH   1114 h  obs 
+  427 s  hyderabad     keep_suspect_outlier   B II-B   R II-B   AEH   1110 h  obs 
+  430 s  singapore     baseline               B II-A   R II-A   AEH    102 h  obs 2019 2020 2021 2022 2023 2024
+  435 s  singapore     keep_suspect           B II-A   R II-A   AEH    102 h  obs 2019 2020 2021 2022 2023 2024
+  443 s  singapore     outlier_rule           B II-A   R II-A   AEH    102 h  obs 2019 2020 2021 2022 2023 2024
+  443 s  singapore     keep_suspect_outlier   B II-A   R II-A   AEH    102 h  obs 2019 2020 2021 2022 2023 2024
+  446 s  johor         baseline               B II-A   R II-A   AEH    278 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  450 s  johor         keep_suspect           B II-A   R II-A   AEH    276 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  454 s  johor         outlier_rule           B II-A   R II-A   AEH    278 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  462 s  johor         keep_suspect_outlier   B II-A   R II-A   AEH    276 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  462 s  tokyo         baseline               B II-A   R II-A   AEH    132 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  465 s  tokyo         keep_suspect           B II-A   R II-A   AEH    132 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  469 s  tokyo         outlier_rule           B II-A   R II-A   AEH    132 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  473 s  tokyo         keep_suspect_outlier   B II-A   R II-A   AEH    132 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  479 s  sydney        baseline               B II-B   R II-B   AEH     42 h  obs 2021 2022 2023 2024
+  479 s  sydney        keep_suspect           B II-B   R II-B   AEH     42 h  obs 2021 2022 2023 2024
+  481 s  sydney        outlier_rule           B II-B   R II-B   AEH     42 h  obs 2021 2022 2023 2024
+  485 s  sydney        keep_suspect_outlier   B II-B   R II-B   AEH     42 h  obs 2021 2022 2023 2024
+  490 s  stockholm     baseline               B I      R I      AEH      0 h  obs 2016 2017 2018 2019 2020 2021
+  495 s  stockholm     keep_suspect           B I      R I      AEH      0 h  obs 2016 2017 2018 2019 2020 2021
+  495 s  stockholm     outlier_rule           B I      R I      AEH      0 h  obs 2016 2017 2018 2019 2020 2021
+  497 s  stockholm     keep_suspect_outlier   B I      R I      AEH      0 h  obs 2016 2017 2018 2019 2020 2021
+  504 s  southholland  baseline               B II-A   R II-A   AEH     12 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  509 s  southholland  keep_suspect           B II-A   R II-A   AEH     12 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  514 s  southholland  outlier_rule           B II-A   R II-A   AEH     12 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  514 s  southholland  keep_suspect_outlier   B II-A   R II-A   AEH     12 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  517 s  chicago       baseline               B II-B   R II-B   AEH    156 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  522 s  chicago       keep_suspect           B II-B   R II-B   AEH    156 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  524 s  chicago       outlier_rule           B II-B   R II-B   AEH    156 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+  527 s  chicago       keep_suspect_outlier   B II-B   R II-B   AEH    156 h  obs 2016 2017 2018 2019 2020 2021 2022 2023 2024
+         hub              variant fluid_realistic  p90_year  aeh_B_p90_h                                obs_year_list  obs_p90_year class_B_final class_R_final  ptdf_B_obs_max_pct  t_max_obs_c  hot_hours_added  rule_spike_n  rule_era_n  cold_summer_n
+   amsterdam             baseline            pg35      2022            5 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-A          II-A                24.0         36.1              NaN           NaN         NaN              0
+   amsterdam         keep_suspect            pg35      2022            5 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-A          II-A                24.0         36.1              0.0           0.0         0.0              0
+   amsterdam         outlier_rule            pg35      2022            5 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-A          II-A                24.0         36.1              0.0           0.0         0.0              0
+   amsterdam keep_suspect_outlier            pg35      2022            5 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-A          II-A                24.0         36.1              0.0           0.0         0.0              0
+     ashburn             baseline            pg35      2002          149 2016 2017 2018 2019 2020 2021 2022 2023 2024        2016.0          II-A          II-A                40.3         37.8              NaN           NaN         NaN              0
+     ashburn         keep_suspect            pg35      2002          149 2016 2017 2018 2019 2020 2021 2022 2023 2024        2016.0          II-A          II-A                40.3         37.8              0.0           0.0         0.0              0
+     ashburn         outlier_rule            pg35      2002          149 2016 2017 2018 2019 2020 2021 2022 2023 2024        2016.0          II-A          II-A                40.3         37.8              0.0           0.0         0.0              0
+     ashburn keep_suspect_outlier            pg35      2002          149 2016 2017 2018 2019 2020 2021 2022 2023 2024        2016.0          II-A          II-A                40.3         37.8              0.0           0.0         0.0              0
+       cairo             baseline           water      2016          764 2016 2017 2018 2019 2020 2021 2022 2023 2024        2021.0          II-B          II-B               100.0         45.0              NaN           NaN         NaN              0
+       cairo         keep_suspect           water      2016          765 2016 2017 2018 2019 2020 2021 2022 2023 2024        2021.0          II-B          II-B               100.0         45.0              3.0           0.0         0.0              0
+       cairo         outlier_rule           water      2016          764 2016 2017 2018 2019 2020 2021 2022 2023 2024        2021.0          II-B          II-B               100.0         45.0              0.0           0.0         0.0              0
+       cairo keep_suspect_outlier           water      2016          765 2016 2017 2018 2019 2020 2021 2022 2023 2024        2021.0          II-B          II-B               100.0         45.0              3.0           1.0         0.0              0
+    cheyenne             baseline            pg35      2006          121 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-B          II-B                45.3         37.2              NaN           NaN         NaN              0
+    cheyenne         keep_suspect            pg35      2006          122 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-B          II-B                45.3         37.2             19.0           0.0         0.0              0
+    cheyenne         outlier_rule            pg35      2006          121 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-B          II-B                45.3         37.2              0.0           0.0         6.0              0
+    cheyenne keep_suspect_outlier            pg35      2006          122 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-B          II-B                45.3         37.2             19.0           0.0         6.0              0
+     chicago             baseline            pg35      2011          156 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-B          II-B                45.1         38.3              NaN           NaN         NaN              0
+     chicago         keep_suspect            pg35      2011          156 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-B          II-B                45.1         38.3              0.0           0.0         0.0              0
+     chicago         outlier_rule            pg35      2011          156 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-B          II-B                45.1         38.3              0.0           0.0         0.0              0
+     chicago keep_suspect_outlier            pg35      2011          156 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-B          II-B                45.1         38.3              0.0           0.0         0.0              0
+    columbus             baseline            pg35      2011          101 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-A          II-A                26.1         36.1              NaN           NaN         NaN              0
+    columbus         keep_suspect            pg35      2011          101 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-A          II-A                26.1         36.1              0.0           0.0         0.0              0
+    columbus         outlier_rule            pg35      2011          101 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-A          II-A                26.1         36.1              0.0           0.0         0.0              0
+    columbus keep_suspect_outlier            pg35      2011          101 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-A          II-A                26.1         36.1              0.0           0.0         0.0              0
+      dallas             baseline            pg35      2022          910 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-B          II-B                85.2         42.8              NaN           NaN         NaN              0
+      dallas         keep_suspect            pg35      2022          910 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-B          II-B                85.2         42.8              2.0           0.0         0.0              0
+      dallas         outlier_rule            pg35      2022          910 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-B          II-B                85.2         42.8              0.0           0.0         1.0              0
+      dallas keep_suspect_outlier            pg35      2022          910 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-B          II-B                85.2         42.8              2.0           0.0         1.0              0
+       dubai             baseline           water      2012         2938 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0          II-B          II-B               100.0         49.0              NaN           NaN         NaN              0
+       dubai         keep_suspect           water      2012         2938 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0         III-A         III-A               100.0         49.0              4.0           0.0         0.0              0
+       dubai         outlier_rule           water      2012         2938 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0          II-B          II-B               100.0         49.0              0.0           0.0         0.0              0
+       dubai keep_suspect_outlier           water      2012         2938 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0         III-A         III-A               100.0         49.0              4.0           0.0         0.0              0
+      dublin             baseline            pg35      2000            0 2016 2017 2018 2019 2020 2021 2022 2023 2024        2016.0             I             I                 0.0         30.0              NaN           NaN         NaN              0
+      dublin         keep_suspect            pg35      2000            0 2016 2017 2018 2019 2020 2021 2022 2023 2024        2016.0             I             I                 0.0         31.2              0.0           0.0         0.0              0
+      dublin         outlier_rule            pg35      2000            0 2016 2017 2018 2019 2020 2021 2022 2023 2024        2016.0             I             I                 0.0         30.0              0.0           0.0         0.0              0
+      dublin keep_suspect_outlier            pg35      2000            0 2016 2017 2018 2019 2020 2021 2022 2023 2024        2016.0             I             I                 0.0         31.2              0.0           0.0         0.0              0
+   frankfurt             baseline            pg35      2015           74 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-B          II-B                60.2         40.0              NaN           NaN         NaN              0
+   frankfurt         keep_suspect            pg35      2015           74 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-B          II-B                60.2         40.0              0.0           0.0         0.0              0
+   frankfurt         outlier_rule            pg35      2015           74 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-B          II-B                60.2         40.0              0.0           0.0         0.0              0
+   frankfurt keep_suspect_outlier            pg35      2015           74 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-B          II-B                60.2         40.0              0.0           0.0         0.0              0
+   hyderabad             baseline           water      2003         1114                                          NaN           NaN          II-B          II-B                 NaN          NaN              NaN           NaN         NaN              0
+   hyderabad         keep_suspect           water      2003         1110                                          NaN           NaN          II-B          II-B                 NaN          NaN              9.0           0.0         0.0              0
+   hyderabad         outlier_rule           water      2003         1114                                          NaN           NaN          II-B          II-B                 NaN          NaN              0.0           0.0         0.0              0
+   hyderabad keep_suspect_outlier           water      2003         1110                                          NaN           NaN          II-B          II-B                 NaN          NaN              9.0           0.0         0.0              0
+johannesburg             baseline            pg35      2018          135                                          NaN           NaN          II-B          II-B                 NaN          NaN              NaN           NaN         NaN              0
+johannesburg         keep_suspect            pg35      2018          135                                          NaN           NaN          II-B          II-B                 NaN          NaN             10.0           0.0         0.0              0
+johannesburg         outlier_rule            pg35      2018          135                                          NaN           NaN          II-B          II-B                 NaN          NaN              0.0           0.0         0.0              0
+johannesburg keep_suspect_outlier            pg35      2018          135                                          NaN           NaN          II-B          II-B                 NaN          NaN             10.0           1.0         0.0              0
+       johor             baseline           water      2014          278 2016 2017 2018 2019 2020 2021 2022 2023 2024        2024.0          II-A          II-A                32.9         37.0              NaN           NaN         NaN              0
+       johor         keep_suspect           water      2014          276 2016 2017 2018 2019 2020 2021 2022 2023 2024        2024.0          II-A          II-A                32.9         37.0              3.0           0.0         0.0              0
+       johor         outlier_rule           water      2014          278 2016 2017 2018 2019 2020 2021 2022 2023 2024        2024.0          II-A          II-A                32.9         37.0              0.0           0.0         0.0              0
+       johor keep_suspect_outlier           water      2014          276 2016 2017 2018 2019 2020 2021 2022 2023 2024        2024.0          II-A          II-A                32.9         37.0              3.0           0.0         0.0              0
+      london             baseline            pg35      2003            8 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-B          II-B                46.0         38.5              NaN           NaN         NaN              0
+      london         keep_suspect            pg35      2003            8 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-B          II-B                61.7         40.2              5.0           0.0         0.0              0
+      london         outlier_rule            pg35      2003            8 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-B          II-B                46.0         38.5              0.0           0.0         0.0              0
+      london keep_suspect_outlier            pg35      2003            8 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-B          II-B                61.7         40.2              5.0           0.0         0.0              0
+       lulea             baseline            pg35      2000            0 2016 2017 2018 2019 2020 2021 2022 2023 2024        2016.0             I             I                 0.0         30.3              NaN           NaN         NaN              0
+       lulea         keep_suspect            pg35      2000            0 2016 2017 2018 2019 2020 2021 2022 2023 2024        2016.0             I             I                 0.0         30.3              0.0           0.0         0.0              0
+       lulea         outlier_rule            pg35      2000            0 2016 2017 2018 2019 2020 2021 2022 2023 2024        2016.0             I             I                 0.0         30.3              0.0           2.0         2.0              0
+       lulea keep_suspect_outlier            pg35      2000            0 2016 2017 2018 2019 2020 2021 2022 2023 2024        2016.0             I             I                 0.0         30.3              0.0           2.0         2.0              0
+      madrid             baseline            pg35      2015          437 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0          II-B          II-B                79.1         42.0              NaN           NaN         NaN              0
+      madrid         keep_suspect            pg35      2015          437 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0          II-B          II-B                82.4         42.4              7.0           0.0         0.0              0
+      madrid         outlier_rule            pg35      2015          437 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0          II-B          II-B                79.1         42.0              0.0           0.0         0.0              0
+      madrid keep_suspect_outlier            pg35      2015          437 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0          II-B          II-B                82.4         42.4              7.0           0.0         0.0              0
+   marseille             baseline            pg35      2022          151 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-B          II-B                52.0         39.1              NaN           NaN         NaN             15
+   marseille         keep_suspect            pg35      2022          151 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-B          II-B                52.0         39.1              2.0           0.0         0.0             15
+   marseille         outlier_rule            pg35      2022          151 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-B          II-B                52.0         39.1              0.0          21.0        19.0              9
+   marseille keep_suspect_outlier            pg35      2022          151 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-B          II-B                52.0         39.1              2.0          26.0        32.0              8
+       milan             baseline            pg35      2023           89      2016 2017 2018 2020 2021 2022 2023 2024        2023.0          II-A          II-A                35.0         37.2              NaN           NaN         NaN              0
+       milan         keep_suspect            pg35      2023           89      2016 2017 2018 2020 2021 2022 2023 2024        2023.0          II-A          II-A                35.1         37.2              2.0           0.0         0.0              0
+       milan         outlier_rule            pg35      2023           89      2016 2017 2018 2020 2021 2022 2023 2024        2023.0          II-A          II-A                35.0         37.2              0.0           0.0         0.0              0
+       milan keep_suspect_outlier            pg35      2023           89      2016 2017 2018 2020 2021 2022 2023 2024        2023.0          II-A          II-A                35.1         37.2              1.0           1.0         1.0              0
+    montreal             baseline            pg35      2018           11 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-A          II-A                23.0         36.0              NaN           NaN         NaN              0
+    montreal         keep_suspect            pg35      2018           10 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-A          II-A                23.4         36.0              2.0           0.0         0.0              0
+    montreal         outlier_rule            pg35      2018           11 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-A          II-A                23.0         36.0              0.0           0.0         0.0              0
+    montreal keep_suspect_outlier            pg35      2018           10 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-A          II-A                23.4         36.0              2.0           0.0         0.0              0
+      mumbai             baseline           water      2002          542 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-A          II-A                68.9         41.0              NaN           NaN         NaN              0
+      mumbai         keep_suspect           water      2002          542 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-A          II-A                68.9         41.0              0.0           0.0         0.0              0
+      mumbai         outlier_rule           water      2002          542 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-A          II-A                68.9         41.0              0.0           0.0         0.0              0
+      mumbai keep_suspect_outlier           water      2002          542 2016 2017 2018 2019 2020 2021 2022 2023 2024        2018.0          II-A          II-A                68.9         41.0              0.0           0.0         0.0              0
+       paris             baseline            pg35      2020           53 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-A          II-A                76.1         41.8              NaN           NaN         NaN             60
+       paris         keep_suspect            pg35      2020           53 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-A          II-A                76.1         41.8              2.0           0.0         0.0             60
+       paris         outlier_rule            pg35      2020           53 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-A          II-A                76.1         41.8              0.0          45.0        28.0             41
+       paris keep_suspect_outlier            pg35      2020           53 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-A          II-A                76.1         41.8              2.0          53.0        37.0             35
+     phoenix             baseline            pg35      2023         2197 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-B          II-B               100.0         48.3              NaN           NaN         NaN              0
+     phoenix         keep_suspect            pg35      2023         2196 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-B          II-B               100.0         48.3              0.0           0.0         0.0              0
+     phoenix         outlier_rule            pg35      2023         2197 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-B          II-B               100.0         48.3              0.0           0.0         0.0              0
+     phoenix keep_suspect_outlier            pg35      2023         2196 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-B          II-B               100.0         48.3              0.0           0.0         0.0              0
+   queretaro             baseline            pg35      2025           96                2019 2020 2021 2022 2023 2024        2024.0          II-B          II-B                47.1         37.4              NaN           NaN         NaN              0
+   queretaro         keep_suspect            pg35      2025           96                2019 2020 2021 2022 2023 2024        2024.0          II-B          II-B                47.1         37.4              0.0           0.0         0.0              0
+   queretaro         outlier_rule            pg35      2025           96                2019 2020 2021 2022 2023 2024        2024.0          II-B          II-B                47.1         37.4              0.0          11.0         0.0              0
+   queretaro keep_suspect_outlier            pg35      2025           96                2019 2020 2021 2022 2023 2024        2024.0          II-B          II-B                47.1         37.4              0.0          11.0         0.0              0
+      riyadh             baseline            pg35      2010         2780 2016 2017 2018 2019 2020 2021 2022 2023 2024        2024.0          II-B          II-B               100.0         48.0              NaN           NaN         NaN              0
+      riyadh         keep_suspect            pg35      2010         2780 2016 2017 2018 2019 2020 2021 2022 2023 2024        2024.0          II-B          II-B               100.0         48.0             16.0           0.0         0.0              0
+      riyadh         outlier_rule            pg35      2010         2780 2016 2017 2018 2019 2020 2021 2022 2023 2024        2024.0          II-B          II-B               100.0         48.0              0.0           0.0         0.0              0
+      riyadh keep_suspect_outlier            pg35      2010         2780 2016 2017 2018 2019 2020 2021 2022 2023 2024        2024.0          II-B          II-B               100.0         48.0             16.0           0.0         0.0              0
+    saltlake             baseline            pg35      2003          555 2016 2017 2018 2019 2020 2021 2022 2023 2024        2021.0          II-B          II-B                73.3         41.1              NaN           NaN         NaN              0
+    saltlake         keep_suspect            pg35      2003          555 2016 2017 2018 2019 2020 2021 2022 2023 2024        2021.0          II-B          II-B                73.3         41.1              0.0           0.0         0.0              0
+    saltlake         outlier_rule            pg35      2003          555 2016 2017 2018 2019 2020 2021 2022 2023 2024        2021.0          II-B          II-B                73.3         41.1              0.0           0.0         0.0              0
+    saltlake keep_suspect_outlier            pg35      2003          555 2016 2017 2018 2019 2020 2021 2022 2023 2024        2021.0          II-B          II-B                73.3         41.1              0.0           0.0         0.0              0
+    santiago             baseline            pg35      2015           55 2016 2017 2018 2019 2020 2021 2022 2023 2024        2017.0          II-B          II-B                45.1         38.0              NaN           NaN         NaN              0
+    santiago         keep_suspect            pg35      2015           55 2016 2017 2018 2019 2020 2021 2022 2023 2024        2017.0          II-B          II-B                45.1         38.0             24.0           0.0         0.0              0
+    santiago         outlier_rule            pg35      2015           55 2016 2017 2018 2019 2020 2021 2022 2023 2024        2017.0          II-B          II-B                45.1         38.0              0.0           0.0         0.0              0
+    santiago keep_suspect_outlier            pg35      2015           55 2016 2017 2018 2019 2020 2021 2022 2023 2024        2017.0          II-B          II-B                45.1         38.0             24.0           0.0         0.0              0
+    saopaulo             baseline           water      2023           67 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-A          II-A                38.5         37.1              NaN           NaN         NaN              0
+    saopaulo         keep_suspect           water      2020           48 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-A          II-A                37.4         37.0             14.0           0.0         0.0              0
+    saopaulo         outlier_rule           water      2023           67 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-A          II-A                38.5         37.1              0.0           2.0         1.0              0
+    saopaulo keep_suspect_outlier           water      2020           48 2016 2017 2018 2019 2020 2021 2022 2023 2024        2020.0          II-A          II-A                37.4         37.0             14.0           8.0         4.0              0
+   singapore             baseline           water      2025          102                2019 2020 2021 2022 2023 2024        2024.0          II-A          II-A                23.3         36.0              NaN           NaN         NaN              0
+   singapore         keep_suspect           water      2025          102                2019 2020 2021 2022 2023 2024        2024.0          II-A          II-A                23.3         36.0              1.0           0.0         0.0              0
+   singapore         outlier_rule           water      2025          102                2019 2020 2021 2022 2023 2024        2024.0          II-A          II-A                23.3         36.0              0.0           0.0         0.0              0
+   singapore keep_suspect_outlier           water      2025          102                2019 2020 2021 2022 2023 2024        2024.0          II-A          II-A                23.3         36.0              1.0           0.0         0.0              0
+southholland             baseline            pg35      2018           12 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-A          II-A                43.3         38.2              NaN           NaN         NaN              0
+southholland         keep_suspect            pg35      2018           12 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-A          II-A                43.3         38.2              0.0           0.0         0.0              0
+southholland         outlier_rule            pg35      2018           12 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-A          II-A                43.3         38.2              0.0           0.0         0.0              0
+southholland keep_suspect_outlier            pg35      2018           12 2016 2017 2018 2019 2020 2021 2022 2023 2024        2022.0          II-A          II-A                43.3         38.2              0.0           0.0         0.0              0
+   stockholm             baseline            pg35      2000            0                2016 2017 2018 2019 2020 2021        2016.0             I             I                 0.0         32.9              NaN           NaN         NaN              0
+   stockholm         keep_suspect            pg35      2000            0                2016 2017 2018 2019 2020 2021        2016.0             I             I                 0.0         32.9              0.0           0.0         0.0              0
+   stockholm         outlier_rule            pg35      2000            0                2016 2017 2018 2019 2020 2021        2016.0             I             I                 0.0         32.9              0.0           0.0         0.0              0
+   stockholm keep_suspect_outlier            pg35      2000            0                2016 2017 2018 2019 2020 2021        2016.0             I             I                 0.0         32.9              0.0           0.0         0.0              0
+      sydney             baseline           water      2009           42                          2021 2022 2023 2024        2023.0          II-B          II-B                50.1         38.9              NaN           NaN         NaN              0
+      sydney         keep_suspect           water      2009           42                          2021 2022 2023 2024        2023.0          II-B          II-B                50.1         38.9              1.0           0.0         0.0              0
+      sydney         outlier_rule           water      2009           42                          2021 2022 2023 2024        2023.0          II-B          II-B                50.1         38.9              0.0           0.0         0.0              0
+      sydney keep_suspect_outlier           water      2009           42                          2021 2022 2023 2024        2023.0          II-B          II-B                50.1         38.9              1.0           0.0         0.0              0
+       tokyo             baseline            pg35      2024          132 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0          II-A          II-A                42.1         38.0              NaN           NaN         NaN              0
+       tokyo         keep_suspect            pg35      2024          132 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0          II-A          II-A                42.1         38.0              0.0           0.0         0.0              0
+       tokyo         outlier_rule            pg35      2024          132 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0          II-A          II-A                42.1         38.0              0.0           0.0         0.0              0
+       tokyo keep_suspect_outlier            pg35      2024          132 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0          II-A          II-A                42.1         38.0              0.0           0.0         0.0              0
+      zurich             baseline            pg35      2023           34 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0          II-A          II-A                28.1         36.1              NaN           NaN         NaN              0
+      zurich         keep_suspect            pg35      2023           34 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0          II-A          II-A                28.1         36.1              0.0           0.0         0.0              0
+      zurich         outlier_rule            pg35      2023           34 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0          II-A          II-A                28.1         36.1              0.0           0.0         0.0              0
+      zurich keep_suspect_outlier            pg35      2023           34 2016 2017 2018 2019 2020 2021 2022 2023 2024        2023.0          II-A          II-A                28.1         36.1              0.0           0.0         0.0              0
+
+class_B_final_changed (2):
+  hub              variant base_class_B_final class_B_final base_class_R_final class_R_final                           base_obs_year_list                                obs_year_list
+dubai         keep_suspect               II-B         III-A               II-B         III-A 2016 2017 2018 2019 2020 2021 2022 2023 2024 2016 2017 2018 2019 2020 2021 2022 2023 2024
+dubai keep_suspect_outlier               II-B         III-A               II-B         III-A 2016 2017 2018 2019 2020 2021 2022 2023 2024 2016 2017 2018 2019 2020 2021 2022 2023 2024
+
+class_R_final_changed (2):
+  hub              variant base_class_B_final class_B_final base_class_R_final class_R_final                           base_obs_year_list                                obs_year_list
+dubai         keep_suspect               II-B         III-A               II-B         III-A 2016 2017 2018 2019 2020 2021 2022 2023 2024 2016 2017 2018 2019 2020 2021 2022 2023 2024
+dubai keep_suspect_outlier               II-B         III-A               II-B         III-A 2016 2017 2018 2019 2020 2021 2022 2023 2024 2016 2017 2018 2019 2020 2021 2022 2023 2024
+
+obs_years_changed (0):
+none
+
+builder check: {'identical': 33}
+baseline matches hub_summary B: True  R: True
+pad rows with hours above the ceiling at zero deficit: 0
+written .\papers\paper1_climate_limits\results\robustness_isd_filter.csv (132 rows) and the flags (293 hours) in 527 s
+                                case  obs_p90_year  t_09_c   td_09_c  t_10_c   td_10_c  aeh_Bpad_obs_p90_h  ptdf_Bpad_obs_p90_pct class_B class_B_observed_check class_B_final class_R_final fluid_realistic
+       paper: both dew points filled          2023    38.9 12.497757    38.0 17.698555                   1               4.541866    II-B                   II-B          II-B          II-B           water
+                      10:00 put back          2023    38.9 12.497757    38.0 31.000000                   2               4.541866    II-B                   II-B          II-B          II-B           water
+        09:00 put back, first report          2023    38.9 31.300000    38.0 17.698555                   2               6.020910    II-B                  III-A         III-A         III-A           water
+both put back, first report at 09:00          2023    38.9 31.300000    38.0 31.000000                   3               6.020910    II-B                  III-A         III-A         III-A           water
+both put back, other report at 09:00          2023    39.0 31.000000    38.0 31.000000                   3               4.572569    II-B                   II-B          II-B          II-B           water
+reports at 09:00: FM-12 TMP +0389,1 DEW +0313,2; FM-15 TMP +0390,1 DEW +0310,2
+written .\papers\paper1_climate_limits\results\robustness_isd_filter_dubai.csv

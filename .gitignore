@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Data stay local (about 7.5 GB): they hold NOAA station hours that may not be passed on (LICENSE-DATA.md).
+# The pipelines download and rebuild them.
+data/
+
+# Two result files list station hours: they stay local too until NCEI answers (LICENSE-DATA.md).
+# Their scripts rebuild them.
+papers/paper1_climate_limits/results/robustness_isd_filter_flags.csv
+papers/paper1_climate_limits/figures/out/fig4_heat_events_data.csv
+
+# Large or rebuilt outputs
+papers/*/results/superseded/
+*.part.npz
+
+# Credentials: never in the repository
+.cdsapirc
+*.env
+*.egg-info/
+
+# Per-cell global reductions (33 MB): not in the repository; global_summary.py rebuilds them
+papers/*/results/global_cells*.npz

@@ -1,0 +1,8 @@
+written .\papers\paper1_climate_limits\figures\out\fig2_global.png
+axes: equirectangular (plate carree), equal aspect; coastline: ERA5 land-sea mask, 0.5 contour
+filled hub dots are drawn above the open heat-reuse circles
+markers: 3.8 pt (hub) and 4.2 pt (heat-reuse site) across, 2.97 and 3.28 deg at print size
+overlapping markers: Amsterdam and South Holland (0.64 deg apart; W. Europe / W. Europe)
+overlapping markers: Frankfurt and Zurich (2.69 deg apart; C. Europe / C. Europe)
+overlapping markers: Zurich and Milan (2.01 deg apart; C. Europe / S. Europe)
+overlapping markers: Singapore and Johor Bahru (0.34 deg apart; SE. Asia / Malaysia)

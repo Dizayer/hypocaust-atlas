@@ -1,0 +1,36 @@
+# How to cite this repository. GitHub shows it as "Cite this repository", and Zenodo reads it when it archives a
+# release: authors, title, license (Zenodo support pages on CITATION.cff and on licenses, read on 6 Dec 2026).
+# The abstract states the use of AI tools, as Zenodo's policy for depositors asks of a record's description.
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite them as below."
+type: software
+title: "hypocaust-atlas: code and results of the Hypocaust Atlas, Phase 1"
+version: 0.1.0
+doi: 10.5281/zenodo.24908666
+authors:
+  - family-names: Kaced
+    given-names: Yazid
+    orcid: "https://orcid.org/0009-0009-1485-0640"
+repository-code: "https://github.com/Dizayer/hypocaust-atlas"
+# The code is under MIT (LICENSE); the results, tables, figures, CLAIMS.md and the text of the paper are under
+# CC BY 4.0 (LICENSE-DATA.md). CFF reads a list of licenses as a choice between them, so the field gives the code
+# license only, and the abstract states both.
+license: MIT
+abstract: >-
+  Code and yearly results of Phase 1 of the Hypocaust Atlas: where, and for how many hours a year, a dry cooler
+  alone can reject the liquid heat of racks whose coolant supply may reach 45 °C, at 30 data center hubs and 4
+  sites chosen for heat reuse, and what wetted pads, glycol, urban heat and night fan-noise limits change. The
+  code is under the MIT license (LICENSE). The results, tables and figures, CLAIMS.md and the text of the Phase 1
+  paper are under CC BY 4.0 (LICENSE-DATA.md). The input data keep their own terms, and NOAA's hourly station
+  data are not included. The research idea, the hypotheses and every decision are Yazid Kaced's. Claude
+  (Anthropic) was used to write and run the code, to search for and check sources, and to draft text. The
+  author checked the results and takes responsibility
+  for them.
+keywords:
+  - data center cooling
+  - liquid cooling
+  - dry cooler
+  - free cooling
+  - climate
+  - ERA5-Land
+  - CMIP6

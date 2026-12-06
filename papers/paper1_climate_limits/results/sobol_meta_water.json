@@ -1,0 +1,11 @@
+{
+ "n": 4096,
+ "d": 10,
+ "samples_per_hub": 49152,
+ "hubs": [
+  "paris",
+  "madrid",
+  "phoenix",
+  "singapore"
+ ]
+}

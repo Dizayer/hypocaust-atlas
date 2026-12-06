@@ -1,0 +1,31 @@
+hub,name,water_Bpad_p90_l_per_mwh,bws_raw,bws_cat,bws_label,class_B_final
+lulea,Luleå,0.000,0.044,0,Low (<10%),I
+dublin,Dublin (Grange Castle),0.000,0.105,1,Low - Medium (10-20%),I
+london,London (Slough),0.332,0.522,3,High (40-80%),II-B
+amsterdam,Amsterdam (Haarlemmermeer),0.125,0.075,0,Low (<10%),II-A
+paris,Paris (Saint-Denis),2.567,0.133,1,Low - Medium (10-20%),II-A
+frankfurt,Frankfurt (Sossenheim),4.329,0.548,3,High (40-80%),II-B
+zurich,Zurich (Glattbrugg),1.194,0.088,0,Low (<10%),II-A
+milan,Milan (Settimo Milanese),3.921,0.126,1,Low - Medium (10-20%),II-A
+madrid,Madrid (Alcobendas),28.655,3.031,4,Extremely High (>80%),II-B
+marseille,Marseille (port),5.041,0.492,3,High (40-80%),II-B
+ashburn,Ashburn (Data Center Alley),5.293,0.056,0,Low (<10%),II-A
+columbus,Columbus (New Albany),3.911,0.357,2,Medium - High (20-40%),II-A
+dallas,Dallas-Fort Worth,60.099,0.926,4,Extremely High (>80%),II-B
+phoenix,Phoenix (Mesa/Goodyear),237.614,2.482,4,Extremely High (>80%),II-B
+saltlake,Salt Lake City,37.306,0.470,3,High (40-80%),II-B
+cheyenne,Cheyenne / Denver corridor,4.772,2.243,4,Extremely High (>80%),II-B
+montreal,Montreal,0.275,0.006,0,Low (<10%),II-A
+queretaro,Querétaro,3.156,1.277,4,Extremely High (>80%),II-B
+santiago,Santiago (Quilicura),1.588,4.246,4,Extremely High (>80%),II-B
+saopaulo,São Paulo (Barueri),2.282,0.278,2,Medium - High (20-40%),II-A
+riyadh,Riyadh,346.189,,4,Extremely High (>80%),II-B
+dubai,Dubai / Abu Dhabi,278.422,,4,Extremely High (>80%),II-B
+cairo,Cairo (New Administrative Capital),45.126,1.908,4,Extremely High (>80%),II-B
+johannesburg,Johannesburg (Midrand),4.105,1.909,4,Extremely High (>80%),II-B
+mumbai,Mumbai (Navi Mumbai),20.445,0.129,1,Low - Medium (10-20%),II-A
+hyderabad,Hyderabad,101.418,6.818,4,Extremely High (>80%),II-B
+singapore,Singapore (Jurong/Tuas),2.089,0.043,0,Low (<10%),II-A
+johor,Johor Bahru (Sedenak),7.004,0.043,0,Low (<10%),II-A
+tokyo,Tokyo (Inzai),4.289,0.394,2,Medium - High (20-40%),II-A
+sydney,Sydney (Macquarie Park),2.526,0.627,3,High (40-80%),II-B

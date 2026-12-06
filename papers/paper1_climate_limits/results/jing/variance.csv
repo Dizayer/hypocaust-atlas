@@ -1,0 +1,10 @@
+source,output,n_sites,mean,sd,climate_S1,climate_ST,design_S1,design_ST,design_levels
+ours,ptdf (station 2013-2024),30,49.0,31.6,0.869,0.907,0.093,0.131,"archetype A, B, C"
+ours,aeh (station 2013-2024),30,484.6,871.0,0.775,0.9,0.1,0.225,"archetype A, B, C"
+ours,ptdf (era5land 2013-2024),30,41.5,32.7,0.886,0.918,0.082,0.114,"archetype A, B, C"
+ours,aeh (era5land 2013-2024),30,376.2,746.5,0.835,0.936,0.064,0.165,"archetype A, B, C"
+ours,ptdf (era5land 2000-2025),30,43.6,32.2,0.886,0.918,0.082,0.114,"archetype A, B, C"
+ours,aeh (era5land 2000-2025),30,364.6,737.6,0.839,0.94,0.06,0.161,"archetype A, B, C"
+Jing liq_cap (our calc.),"liquid loop, basis max, z cities",27,27.4,29.5,0.599,0.663,,,S S1=0.294 ST=0.357; eps S1=0.039 ST=0.06
+Jing liq_cap (our calc.),"liquid loop, basis max, z cities; S x eps grouped",27,27.4,29.5,0.599,0.663,0.337,0.401,12 cells S 35-44 x eps .60-.85
+Jing liq_cap (our calc.),"liquid loop, basis max, z cities, S = 41 only",27,17.6,24.7,0.91,0.934,0.066,0.09,"eps .60, .72, .85"

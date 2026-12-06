@@ -1,0 +1,7 @@
+pair,period,first,last_excl,hours,mean_diff_c
+Seletar - Changi,before,2016-01-01,2018-09-01,4833,0.9776
+Seletar - Changi,after,2019-01-01,2025-01-01,10813,0.1611
+Seletar - Paya Lebar,before,2016-01-01,2018-09-01,4833,0.0873
+Seletar - Paya Lebar,after,2019-01-01,2025-01-01,10813,-0.4776
+Paya Lebar - Changi,before,2016-01-01,2018-09-01,4833,0.8903
+Paya Lebar - Changi,after,2019-01-01,2025-01-01,10813,0.6386

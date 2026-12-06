@@ -1,0 +1,61 @@
+hub,name,scenario,B_water_dry_aeh_h_p90__now,B_water_dry_aeh_h_p90__med,B_water_dry_aeh_h_p90__min,B_water_dry_aeh_h_p90__max
+amsterdam,Amsterdam,ssp245,5,7,5,7
+amsterdam,Amsterdam,ssp585,5,7,6,8
+ashburn,Ashburn,ssp245,149,227,197,418
+ashburn,Ashburn,ssp585,149,261,208,535
+cairo,Cairo,ssp245,764,1164,1027,1309
+cairo,Cairo,ssp585,764,1302,1121,1389
+cheyenne,Cheyenne / Denver,ssp245,121,189,156,348
+cheyenne,Cheyenne / Denver,ssp585,121,259,185,436
+columbus,Columbus,ssp245,101,161,152,382
+columbus,Columbus,ssp585,101,207,139,534
+dallas,Dallas-Fort Worth,ssp245,910,1174,934,1305
+dallas,Dallas-Fort Worth,ssp585,910,1307,1146,1613
+dubai,Dubai / Abu Dhabi,ssp245,2938,3447,3275,3658
+dubai,Dubai / Abu Dhabi,ssp585,2938,3602,3394,3915
+dublin,Dublin,ssp245,0,0,0,0
+dublin,Dublin,ssp585,0,0,0,0
+frankfurt,Frankfurt,ssp245,74,109,83,171
+frankfurt,Frankfurt,ssp585,74,129,96,261
+hyderabad,Hyderabad,ssp245,1114,1355,1235,1528
+hyderabad,Hyderabad,ssp585,1114,1437,1176,1574
+johannesburg,Johannesburg,ssp245,135,256,211,472
+johannesburg,Johannesburg,ssp585,135,364,356,446
+johor,Johor Bahru,ssp245,278,523,401,768
+johor,Johor Bahru,ssp585,278,631,556,981
+london,London,ssp245,8,13,8,21
+london,London,ssp585,8,30,26,39
+lulea,Luleå,ssp245,0,0,0,0
+lulea,Luleå,ssp585,0,0,0,0
+madrid,Madrid,ssp245,437,599,587,691
+madrid,Madrid,ssp585,437,736,716,878
+marseille,Marseille,ssp245,151,309,216,387
+marseille,Marseille,ssp585,151,405,276,530
+milan,Milan,ssp245,89,201,142,346
+milan,Milan,ssp585,89,269,138,536
+montreal,Montreal,ssp245,11,31,11,84
+montreal,Montreal,ssp585,11,37,23,172
+mumbai,Mumbai,ssp245,542,711,610,1062
+mumbai,Mumbai,ssp585,542,1013,662,1216
+paris,Paris,ssp245,53,98,74,116
+paris,Paris,ssp585,53,108,85,174
+phoenix,Phoenix,ssp245,2197,2540,2341,2712
+phoenix,Phoenix,ssp585,2197,2690,2485,2839
+queretaro,Querétaro,ssp245,96,178,134,211
+queretaro,Querétaro,ssp585,96,182,157,249
+riyadh,Riyadh,ssp245,2780,3249,3057,3399
+riyadh,Riyadh,ssp585,2780,3444,3234,3695
+saltlake,Salt Lake City,ssp245,555,722,583,865
+saltlake,Salt Lake City,ssp585,555,812,659,968
+santiago,Santiago,ssp245,55,93,70,160
+santiago,Santiago,ssp585,55,138,104,184
+saopaulo,São Paulo,ssp245,67,125,78,150
+saopaulo,São Paulo,ssp585,67,166,110,266
+singapore,Singapore,ssp245,102,318,159,561
+singapore,Singapore,ssp585,102,506,365,904
+sydney,Sydney,ssp245,42,62,56,63
+sydney,Sydney,ssp585,42,60,54,82
+tokyo,Tokyo,ssp245,132,223,180,290
+tokyo,Tokyo,ssp585,132,284,179,480
+zurich,Zurich,ssp245,34,52,51,115
+zurich,Zurich,ssp585,34,81,39,241

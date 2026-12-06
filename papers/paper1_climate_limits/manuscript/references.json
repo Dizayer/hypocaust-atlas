@@ -1,0 +1,1363 @@
+[
+  {
+    "key": "Rev2026",
+    "type": "web",
+    "authors": [
+      "Rev"
+    ],
+    "year": 2026,
+    "title": "NVIDIA at CES 2026 (transcript)",
+    "venue": "Rev.com",
+    "doi": null,
+    "url": "https://www.rev.com/transcripts/nvidia-at-ces-2026",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Brandom2026",
+    "type": "news",
+    "authors": [
+      "Brandom, Russell"
+    ],
+    "year": 2026,
+    "title": "Nvidia's new AI system is much easier to cool",
+    "venue": "TechCrunch (news, 5 January 2026, 2:45 PM PST)",
+    "doi": null,
+    "url": "https://techcrunch.com/snippet/3080059/nvidias-new-ai-system-is-much-easier-to-cool/",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "NVIDIA2026a",
+    "type": "vendor",
+    "authors": [
+      "NVIDIA"
+    ],
+    "year": 2026,
+    "title": "NVIDIA DSX MaxLPS Overview",
+    "venue": "NVIDIA documentation, docs.nvidia.com (page last modified 24 November 2026; accessed 29 November 2026)",
+    "doi": null,
+    "url": "https://docs.nvidia.com/dsx/maxlps/overview",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Lenovo2026a",
+    "type": "vendor",
+    "authors": [
+      "Lenovo Press"
+    ],
+    "year": 2026,
+    "title": "Lenovo NVIDIA Vera Rubin NVL72 Product Guide (LP2527)",
+    "venue": "Lenovo (document created or updated 10 November 2026)",
+    "doi": null,
+    "url": "https://lenovopress.lenovo.com/lp2527.pdf",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "McKenney2026",
+    "type": "vendor",
+    "authors": [
+      "McKenney, Sarah",
+      "Petty, Harry"
+    ],
+    "year": 2026,
+    "title": "Maximizing AI Factory Performance per Watt with NVIDIA DSX MaxLPS",
+    "venue": "NVIDIA Technical Blog (24 August 2026)",
+    "doi": null,
+    "url": "https://developer.nvidia.com/blog/maximizing-ai-factory-performance-per-watt-with-nvidia-dsx-maxlps/",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Kopack2026",
+    "type": "news",
+    "authors": [
+      "Kopack, Steve"
+    ],
+    "year": 2026,
+    "title": "AI boom warning sign? Nvidia's new chips hit data center cooling stocks",
+    "venue": "NBC News (news, 6 January 2026)",
+    "doi": null,
+    "url": "https://www.nbcnews.com/business/markets/nvidia-vera-rubin-chip-warning-ai-investing-boom-rcna252679",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Gray2026",
+    "type": "news",
+    "authors": [
+      "Gray, Chris"
+    ],
+    "year": 2026,
+    "title": "Nvidia's Vera Rubin Has Chilling Effect on HVAC Industry",
+    "venue": "ACHR News (news, 9 January 2026)",
+    "doi": null,
+    "url": "https://www.achrnews.com/articles/165683-nvidias-vera-rubin-has-chilling-effect-on-hvac-industry",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "NVIDIA2026e",
+    "type": "vendor",
+    "authors": [
+      "NVIDIA"
+    ],
+    "year": 2026,
+    "title": "Hardware, NVIDIA DGX GB Rack Scale Systems User Guide",
+    "venue": "NVIDIA documentation (last updated 17 September 2026)",
+    "doi": null,
+    "url": "https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Wondimu2024",
+    "type": "report",
+    "authors": [
+      "Wondimu, Berhanu",
+      "Kung, Edward",
+      "Zhou, David",
+      "Zakaib, Brad",
+      "Chu, Clyde"
+    ],
+    "year": 2024,
+    "title": "Liquid to Liquid CDU Test Methodology and Performance Rating, Revision 1.0",
+    "venue": "Open Compute Project (white paper, CC BY-SA 4.0; dated August 2024, version table 11/01/2024)",
+    "doi": null,
+    "url": "https://www.opencompute.org/documents/ocp-wp-l-lcdu-test-methodology-performance-rating-r1-pdf/",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Becker2026",
+    "type": "journal",
+    "authors": [
+      "Becker, William",
+      "Sickinger, David",
+      "VanGeet, Otto",
+      "Pless, Shanti",
+      "Ellwood, Grant"
+    ],
+    "year": 2026,
+    "title": "Data Center High-Temperature Liquid Cooling and Heat Reuse Techno-Economic Study",
+    "venue": "2026 ACEEE Summer Study on Energy Efficiency in Buildings (conference paper)",
+    "doi": null,
+    "url": "https://www.aceee.org/wp-content/uploads/2026/08/data-center-high-temperature-liquid-cooling-and-heat.pdf",
+    "checked_by_author": "2026-12-07"
+  },
+  {
+    "key": "TorresArango2025",
+    "type": "vendor",
+    "authors": [
+      "Torres Arango, Maria A.",
+      "Avelar, Victor",
+      "Lena, Stefano",
+      "McGlocklin, David"
+    ],
+    "year": 2025,
+    "title": "Direct Liquid Cooling System Challenges in Data Centers (White Paper 210, Version 1.1)",
+    "venue": "Schneider Electric, Data Center Research & Strategy (vendor white paper; release date 6 August 2025)",
+    "doi": null,
+    "url": "https://www.se.com/ww/en/download/document/SPD_WP210_EN/",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Euroventnd",
+    "type": "standard-public-page",
+    "authors": [
+      "Eurovent Certita Certification"
+    ],
+    "year": null,
+    "title": "Heat Exchangers (HE) certification programme",
+    "venue": "Eurovent Certita Certification",
+    "doi": null,
+    "url": "https://www.eurovent-certification.com/en/third-party-certification/certification-programmes/he",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "ThermoKey2026",
+    "type": "vendor",
+    "authors": [
+      "ThermoKey"
+    ],
+    "year": 2026,
+    "title": "Cooling solutions Data Center (brochure DC0326EN)",
+    "venue": "ThermoKey",
+    "doi": null,
+    "url": "https://www.thermokey.com/wp-content/uploads/2026/03/Data-Center_DC0326EN_WEB.pdf",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Kelvion2023",
+    "type": "vendor",
+    "authors": [
+      "Kelvion"
+    ],
+    "year": 2023,
+    "title": "Kelvion Select RT datasheet, dry cooler LF-PD203T4H-080Y06D: one selection (515.87 kW; ethylene glycol 30 % vol, 55.0 to 42.0 °C; air 32.0 °C)",
+    "venue": "Selection-software printout, creation date 31 March 2023; PDF hosted by a third-party reseller (resale.de), not a published Kelvion document",
+    "doi": null,
+    "url": "https://www.resale.de/images/161618957_g_rueckkuehler-lf-pd203t4h-080y06d_2023-04-dn100.pdf",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "ACHPnd",
+    "type": "software",
+    "authors": [
+      "ACHP project documentation"
+    ],
+    "year": null,
+    "title": "ACHP documentation: Fin-Tube Heat Exchangers",
+    "venue": "achp.readthedocs.io",
+    "doi": null,
+    "url": "https://achp.readthedocs.io/en/latest/ACHPComponents/FinTubeHX.html",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Wang1998",
+    "type": "journal",
+    "authors": [
+      "Wang, Chi-Chuan",
+      "Tsai, Yu-Min",
+      "Lu, Ding-Chong"
+    ],
+    "year": 1998,
+    "title": "Comprehensive Study of Convex-Louver and Wavy Fin-and-Tube Heat Exchangers",
+    "venue": "Journal of Thermophysics and Heat Transfer 12(3), 423-430",
+    "doi": "10.2514/2.6354",
+    "url": "https://doi.org/10.2514/2.6354",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Heidmann1973",
+    "type": "report",
+    "authors": [
+      "Heidmann, Marcus F.",
+      "Feiler, Charles E."
+    ],
+    "year": 1973,
+    "title": "Noise comparisons from full-scale fan tests at NASA Lewis Research Center",
+    "venue": "NASA Technical Memorandum TM X-68289 (AIAA Aero-Acoustics Conference paper)",
+    "doi": null,
+    "url": "https://ntrs.nasa.gov/api/citations/19730021936/downloads/19730021936.pdf",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "ebmpapst2017",
+    "type": "vendor",
+    "authors": [
+      "ebm-papst"
+    ],
+    "year": 2017,
+    "title": "Technology - Basic principles",
+    "venue": "ebm-papst brochure (PDF of May 2017), copy hosted by the distributor Farnell; 'Influence of speed on noise level', PDF p. 108",
+    "doi": null,
+    "url": "https://nl.farnell.com/wcsstore/ExtendedSitesCatalogAssetStore/cms/asset/pdf/common/storefront/ebm-papst/Technology-Basic_principles.pdf",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Bundesregierung1998",
+    "type": "standard-public-page",
+    "authors": [
+      "Bundesregierung"
+    ],
+    "year": 1998,
+    "title": "Sechste Allgemeine Verwaltungsvorschrift zum Bundes-Immissionsschutzgesetz (Technische Anleitung zum Schutz gegen Laerm, TA Laerm)",
+    "venue": "GMBl 1998 Nr. 26 S. 503; amended BAnz AT 08.06.2017 B5",
+    "doi": null,
+    "url": "https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_26081998_IG19980826.htm",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Gunter1971",
+    "type": "report",
+    "authors": [
+      "Gunter, A.Y.",
+      "Shipes, K.V."
+    ],
+    "year": 1971,
+    "title": "Hot Air Recirculation by Air Coolers",
+    "venue": "Hudson Products Corp.; preprint, 12th National Heat Transfer Conference AIChE-ASME, Tulsa (hosted by Chart Industries)",
+    "doi": null,
+    "url": "https://files.chartindustries.com/hudson/Hot-Air-Recirculation.pdf",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Liao2002",
+    "type": "journal",
+    "authors": [
+      "Liao, Chung-Min",
+      "Chiu, Kun-Hung"
+    ],
+    "year": 2002,
+    "title": "Wind tunnel modeling the system performance of alternative evaporative cooling pads in Taiwan region",
+    "venue": "Building and Environment 37, 177-187",
+    "doi": "10.1016/s0360-1323(00)00098-6",
+    "url": "https://scholars.lib.ntu.edu.tw/bitstreams/785959c4-ebe5-432d-9bb4-0e96e53eb1ca/download",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Filtex2023",
+    "type": "vendor",
+    "authors": [
+      "Filtex Filters"
+    ],
+    "year": 2023,
+    "title": "FILCEL Cellulose Pads - Technical Data Sheet (ES E235-A AU 2303)",
+    "venue": "Filtex Filters; data sheet hosted by the distributor Reece (PDF of August 2023)",
+    "doi": null,
+    "url": "https://digitalassets.reecegroup.com.au/m/6cac6d52ac919fff/original/Technical-Data-Sheet-Filtex-FILCEL-Cellulose-Pads.pdf",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Franco2014",
+    "type": "journal",
+    "authors": [
+      "Franco, Antonio",
+      "Valera, Diego L.",
+      "Peña, Araceli"
+    ],
+    "year": 2014,
+    "title": "Energy Efficiency in Greenhouse Evaporative Cooling Techniques: Cooling Boxes versus Cellulose Pads",
+    "venue": "Energies 7(3), 1427-1447",
+    "doi": "10.3390/en7031427",
+    "url": "https://www.mdpi.com/1996-1073/7/3/1427/htm",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "EnergyPlusnd",
+    "type": "software",
+    "authors": [
+      "EnergyPlus Engineering Reference"
+    ],
+    "year": null,
+    "title": "Evaporative Coolers: Engineering Reference - EnergyPlus 9.1",
+    "venue": "EnergyPlus 9.1 Engineering Reference, web edition by Big Ladder Software (accessed 29 November 2026)",
+    "doi": null,
+    "url": "https://bigladdersoftware.com/epx/docs/9-1/engineering-reference/evaporative-coolers.html",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Melinder2010",
+    "type": "report",
+    "authors": [
+      "Melinder, Å."
+    ],
+    "year": 2010,
+    "title": "Properties of Secondary Working Fluids (Secondary Refrigerants or Coolants, Heat Transfer Fluids) for Indirect Systems, 2nd edition",
+    "venue": "International Institute of Refrigeration (IIF-IIR), Paris; ISBN 9782913149830 per IIR record",
+    "doi": null,
+    "url": "https://iifiir.org/en/fridoc/properties-of-secondary-working-fluids-secondary-refrigerants-or-4239",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Gnielinski1975",
+    "type": "journal",
+    "authors": [
+      "Gnielinski, Volker"
+    ],
+    "year": 1975,
+    "title": "Neue Gleichungen für den Wärme- und den Stoffübergang in turbulent durchströmten Rohren und Kanälen",
+    "venue": "Forschung im Ingenieurwesen 41, 8-16",
+    "doi": "10.1007/bf02559682",
+    "url": "https://doi.org/10.1007/bf02559682",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Gnielinski2013",
+    "type": "journal",
+    "authors": [
+      "Gnielinski, V."
+    ],
+    "year": 2013,
+    "title": "On heat transfer in tubes",
+    "venue": "International Journal of Heat and Mass Transfer 63, 134-140",
+    "doi": "10.1016/j.ijheatmasstransfer.2013.04.015",
+    "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2013.04.015",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Meyer2019",
+    "type": "journal",
+    "authors": [
+      "Meyer, J.P.",
+      "Everts, M.",
+      "Coetzee, N.",
+      "Grote, K.",
+      "Steyn, M."
+    ],
+    "year": 2019,
+    "title": "Heat transfer coefficients of laminar, transitional, quasi-turbulent and turbulent flow in circular tubes",
+    "venue": "International Communications in Heat and Mass Transfer 105, 84-106",
+    "doi": "10.1016/j.icheatmasstransfer.2019.03.016",
+    "url": "https://repository.up.ac.za/bitstream/handle/2263/70329/Meyer_Heat_2019.pdf?sequence=1",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "MunozSabater2021",
+    "type": "journal",
+    "authors": [
+      "Muñoz-Sabater, Joaquín",
+      "Dutra, Emanuel",
+      "Agustí-Panareda, Anna",
+      "Albergel, Clément",
+      "Arduini, Gabriele",
+      "Balsamo, Gianpaolo",
+      "Boussetta, Souhail",
+      "Choulga, Margarita",
+      "Harrigan, Shaun",
+      "Hersbach, Hans",
+      "Martens, Brecht",
+      "Miralles, Diego G.",
+      "Piles, María",
+      "Rodríguez-Fernández, Nemesio J.",
+      "Zsoter, Ervin",
+      "Buontempo, Carlo",
+      "Thépaut, Jean-Noël"
+    ],
+    "year": 2021,
+    "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+    "venue": "Earth System Science Data 13, 4349-4383",
+    "doi": "10.5194/essd-13-4349-2021",
+    "url": "https://essd.copernicus.org/articles/13/4349/2021/",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "C3S2025",
+    "type": "dataset",
+    "authors": [
+      "Copernicus Climate Change Service"
+    ],
+    "year": 2025,
+    "title": "ERA5 Land hourly time-series data from 1950 to present",
+    "venue": "Copernicus Climate Change Service (C3S) Climate Data Store (CDS)",
+    "doi": "10.24381/ee82e357",
+    "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land-timeseries?tab=overview",
+    "accessed": "27 November 2026",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Yu2026",
+    "type": "journal",
+    "authors": [
+      "Yu, Junjie",
+      "Li, Wenyuan",
+      "Li, Lingcheng",
+      "Kumar, Divya",
+      "Sun, Hongyu",
+      "Topping, David O.",
+      "Tang, Guoqiang",
+      "Zheng, Zhonghua"
+    ],
+    "year": 2026,
+    "title": "Evaluating ERA5-Land air temperature and dew point biases in built-up environments in the UK",
+    "venue": "Urban Climate 69, 103088",
+    "doi": "10.1016/j.uclim.2026.103088",
+    "url": "https://www.osti.gov/pages/servlets/purl/3818680",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Smith2011",
+    "type": "journal",
+    "authors": [
+      "Smith, Adam",
+      "Lott, Neal",
+      "Vose, Russ"
+    ],
+    "year": 2011,
+    "title": "The Integrated Surface Database: Recent Developments and Partnerships",
+    "venue": "Bulletin of the American Meteorological Society 92, 704-708",
+    "doi": "10.1175/2011bams3015.1",
+    "url": "https://doi.org/10.1175/2011bams3015.1",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "NOAA2026a",
+    "type": "dataset",
+    "authors": [
+      "NOAA National Centers for Environmental Information"
+    ],
+    "year": 2026,
+    "title": "Integrated Surface Database (ISD) product page",
+    "venue": "NOAA NCEI",
+    "doi": null,
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Cannon2015",
+    "type": "journal",
+    "authors": [
+      "Cannon, Alex J.",
+      "Sobie, Stephen R.",
+      "Murdock, Trevor Q."
+    ],
+    "year": 2015,
+    "title": "Bias Correction of GCM Precipitation by Quantile Mapping: How Well Do Methods Preserve Changes in Quantiles and Extremes?",
+    "venue": "Journal of Climate 28, 6938-6959",
+    "doi": "10.1175/jcli-d-14-00754.1",
+    "url": "https://api.openalex.org/works/doi:10.1175/JCLI-D-14-00754.1",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Meehl2020",
+    "type": "journal",
+    "authors": [
+      "Meehl, Gerald A.",
+      "Senior, Catherine A.",
+      "Eyring, Veronika",
+      "Flato, Gregory",
+      "Lamarque, Jean-Francois",
+      "Stouffer, Ronald J.",
+      "Taylor, Karl E.",
+      "Schlund, Manuel"
+    ],
+    "year": 2020,
+    "title": "Context for interpreting equilibrium climate sensitivity and transient climate response from the CMIP6 Earth system models",
+    "venue": "Science Advances 6(26), eaba1981",
+    "doi": "10.1126/sciadv.aba1981",
+    "url": "https://europepmc.org/article/PMC/PMC7314520",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Kuzma2023",
+    "type": "report",
+    "authors": [
+      "Kuzma, Samantha",
+      "Bierkens, Marc F.P.",
+      "Lakshman, Shivani",
+      "Luo, Tianyi",
+      "Saccoccia, Liz",
+      "Sutanudjaja, Edwin H.",
+      "Van Beek, Rens"
+    ],
+    "year": 2023,
+    "title": "Aqueduct 4.0: Updated Decision-Relevant Global Water Risk Indicators",
+    "venue": "World Resources Institute",
+    "doi": "10.46830/writn.23.00061",
+    "url": "https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "WRI2023",
+    "type": "dataset",
+    "authors": [
+      "World Resources Institute"
+    ],
+    "year": 2023,
+    "title": "Aqueduct 4.0 Current and Future Global Maps Data (data page)",
+    "venue": "World Resources Institute",
+    "doi": null,
+    "url": "https://www.wri.org/data/aqueduct-global-maps-40-data",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Venter2021",
+    "type": "journal",
+    "authors": [
+      "Venter, Zander S.",
+      "Chakraborty, Tirthankar",
+      "Lee, Xuhui"
+    ],
+    "year": 2021,
+    "title": "Crowdsourced air temperatures contrast satellite measures of the urban heat island and its mechanisms",
+    "venue": "Science Advances 7, article eabb9569",
+    "doi": "10.1126/sciadv.abb9569",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8153720/",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Thrasher2022",
+    "type": "journal",
+    "authors": [
+      "Thrasher, Bridget",
+      "Wang, Weile",
+      "Michaelis, Andrew",
+      "Melton, Forrest",
+      "Lee, Tsengdar",
+      "Nemani, Ramakrishna"
+    ],
+    "year": 2022,
+    "title": "NASA Global Daily Downscaled Projections, CMIP6",
+    "venue": "Scientific Data 9, article 262",
+    "doi": "10.1038/s41597-022-01393-4",
+    "url": "https://api.openalex.org/works/doi:10.1038/s41597-022-01393-4",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "NASA2025",
+    "type": "report",
+    "authors": [
+      "NASA Earth Exchange / NASA Center for Climate Simulation"
+    ],
+    "year": 2025,
+    "title": "NEX-GDDP-CMIP6 version 2.0 technical note (latest update 31 May 2025)",
+    "venue": "NASA",
+    "doi": null,
+    "url": "https://nex-gddp-cmip6.s3.us-west-2.amazonaws.com/NEX-GDDP-CMIP6-v2-Tech_Note.pdf",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "NASA2026b",
+    "type": "dataset",
+    "authors": [
+      "NASA"
+    ],
+    "year": 2026,
+    "title": "NASA Earth Exchange Global Daily Downscaled Projections (NEX-GDDP-CMIP6)",
+    "venue": "Registry of Open Data on AWS (accessed 2 December 2026)",
+    "doi": null,
+    "url": "https://registry.opendata.aws/nex-gddp-cmip6/",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Gozcu2017",
+    "type": "journal",
+    "authors": [
+      "Gozcu, Ozan",
+      "Ozada, Berk",
+      "Carfi, Muhammed Ugur",
+      "Erden, Hamza Salih"
+    ],
+    "year": 2017,
+    "title": "Worldwide energy analysis of major free cooling methods for data centers",
+    "venue": "2017 16th IEEE Intersociety Conference on Thermal and Thermomechanical Phenomena in Electronic Systems (ITherm), 968-976",
+    "doi": "10.1109/itherm.2017.7992592",
+    "url": "https://doi.org/10.1109/itherm.2017.7992592",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Karamperidou2026",
+    "type": "journal",
+    "authors": [
+      "Karamperidou, Christina",
+      "Casselman, Jake W.",
+      "Cleveland, Sean B.",
+      "Agonafer, Damena",
+      "Manepalli, Vivek V.",
+      "Mittakolu, Roshith",
+      "Lin, Lingnan",
+      "Rivera Tello, Gerardo A."
+    ],
+    "year": 2026,
+    "title": "Limitations to air free cooling in data centers under rising heat and humidity",
+    "venue": "Scientific Reports 16, article 27036",
+    "doi": "10.1038/s41598-026-56926-3",
+    "url": "https://doi.org/10.1038/s41598-026-56926-3",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Iyengar2012",
+    "type": "journal",
+    "authors": [
+      "Iyengar, Madhusudan",
+      "David, Milnes",
+      "Parida, Pritish",
+      "Kamath, Vinod",
+      "Kochuparambil, Bejoy",
+      "Graybill, David",
+      "Schultz, Mark",
+      "Gaynes, Michael",
+      "Simons, Robert",
+      "Schmidt, Roger",
+      "Chainer, Timothy"
+    ],
+    "year": 2012,
+    "title": "Server liquid cooling with chiller-less data center design to enable significant energy savings",
+    "venue": "2012 28th Annual IEEE Semiconductor Thermal Measurement and Management Symposium (SEMI-THERM), 212-223",
+    "doi": "10.1109/stherm.2012.6188851",
+    "url": "https://doi.org/10.1109/STHERM.2012.6188851",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "David2012",
+    "type": "journal",
+    "authors": [
+      "David, Milnes P.",
+      "Iyengar, Madhusudan",
+      "Parida, Pritish",
+      "Simons, Robert",
+      "Schultz, Mark",
+      "Gaynes, Michael",
+      "Schmidt, Roger",
+      "Chainer, Timothy"
+    ],
+    "year": 2012,
+    "title": "Experimental characterization of an energy efficient chiller-less data center test facility with warm water cooled servers",
+    "venue": "2012 28th Annual IEEE Semiconductor Thermal Measurement and Management Symposium (SEMI-THERM), 232-237",
+    "doi": "10.1109/stherm.2012.6188853",
+    "url": "https://doi.org/10.1109/STHERM.2012.6188853",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Gao2015",
+    "type": "journal",
+    "authors": [
+      "Gao, Tianyi",
+      "David, Milnes",
+      "Geer, James",
+      "Schmidt, Roger",
+      "Sammakia, Bahgat"
+    ],
+    "year": 2015,
+    "title": "A dynamic model of failure scenarios of the dry cooler in a liquid cooled chiller-less data center",
+    "venue": "2015 31st Thermal Measurement, Modeling & Management Symposium (SEMI-THERM), 113-119",
+    "doi": "10.1109/semi-therm.2015.7100149",
+    "url": "https://doi.org/10.1109/SEMI-THERM.2015.7100149",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Zhang2026",
+    "type": "preprint",
+    "authors": [
+      "Zhang, Yingbo",
+      "Masanet, Eric",
+      "Wang, Shengwei"
+    ],
+    "year": 2026,
+    "title": "AI Surge Accelerates the Transition to Liquid Cooling: Rethinking Energy and Water Use in Data Center Cooling",
+    "venue": "Research Square preprint (posted 6 November 2026); also arXiv:2611.23903, version 1 of 18 November 2026",
+    "doi": "10.21203/rs.3.rs-10361694/v1",
+    "url": "https://doi.org/10.21203/rs.3.rs-10361694/v1",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Jing2026a",
+    "type": "preprint",
+    "authors": [
+      "Jing, Jiawei"
+    ],
+    "year": 2026,
+    "title": "Keep the Liquid Loop Separate and Warm: Climate Does Not Set Chiller Capacity In 45 °C Liquid-Cooled AI Data Centres",
+    "venue": "SSRN preprint (Crossref publisher: Elsevier BV)",
+    "doi": "10.2139/ssrn.7552441",
+    "url": "https://doi.org/10.2139/ssrn.7552441",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Jing2026b",
+    "type": "software",
+    "authors": [
+      "Jing, Jiawei"
+    ],
+    "year": 2026,
+    "title": "Design chiller capacity of dry-cooler plants for liquid-cooled data centres: site-level results for AI data-centre sites and climate-zone cities, 2013-2024 weather (version v1.0.0)",
+    "venue": "Zenodo",
+    "doi": "10.5281/zenodo.23102260",
+    "url": "https://doi.org/10.5281/zenodo.23102260",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Bell2014",
+    "type": "journal",
+    "authors": [
+      "Bell, Ian H.",
+      "Wronski, Jorrit",
+      "Quoilin, Sylvain",
+      "Lemort, Vincent"
+    ],
+    "year": 2014,
+    "title": "Pure and Pseudo-pure Fluid Thermophysical Property Evaluation and the Open-Source Thermophysical Property Library CoolProp",
+    "venue": "Industrial & Engineering Chemistry Research 53, 2498-2508",
+    "doi": "10.1021/ie4033999",
+    "url": "https://doi.org/10.1021/ie4033999",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Buck1981",
+    "type": "journal",
+    "authors": [
+      "Buck, Arden L."
+    ],
+    "year": 1981,
+    "title": "New Equations for Computing Vapor Pressure and Enhancement Factor",
+    "venue": "Journal of Applied Meteorology 20, 1527-1532",
+    "doi": "10.1175/1520-0450(1981)020<1527:nefcvp>2.0.co;2",
+    "url": "https://doi.org/10.1175/1520-0450(1981)020<1527:nefcvp>2.0.co;2",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "BuckResearch2012",
+    "type": "report",
+    "authors": [
+      "Buck Research Instruments"
+    ],
+    "year": 2012,
+    "title": "CR-1A User's Manual, Appendix 1: Humidity Conversion Equations (revised July 1996)",
+    "venue": "Buck Research Instruments, LLC (manual dated May 2012)",
+    "doi": null,
+    "url": "https://hygrometers.com/wp-content/uploads/CR-1A-users-manual-2009-12.pdf",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Petukhov1970",
+    "type": "journal",
+    "authors": [
+      "Petukhov, B.S."
+    ],
+    "year": 1970,
+    "title": "Heat Transfer and Friction in Turbulent Pipe Flow with Variable Physical Properties",
+    "venue": "Advances in Heat Transfer 6, 503-564 (Academic Press)",
+    "doi": "10.1016/s0065-2717(08)70153-9",
+    "url": "https://doi.org/10.1016/s0065-2717(08)70153-9",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Herman2017",
+    "type": "journal",
+    "authors": [
+      "Herman, Jon",
+      "Usher, Will"
+    ],
+    "year": 2017,
+    "title": "SALib: An open-source Python library for Sensitivity Analysis",
+    "venue": "The Journal of Open Source Software 2, 97",
+    "doi": "10.21105/joss.00097",
+    "url": "https://doi.org/10.21105/joss.00097",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Carver2023",
+    "type": "dataset",
+    "authors": [
+      "Carver, Robert W.",
+      "Merose, Alex"
+    ],
+    "year": 2023,
+    "title": "ARCO-ERA5: An Analysis-Ready Cloud-Optimized Reanalysis Dataset",
+    "venue": "103rd AMS Annual Meeting, 22nd Conference on AI for Environmental Science, abstract 4A.1 (American Meteorological Society)",
+    "doi": null,
+    "url": "https://ams.confex.com/ams/103ANNUAL/meetingapp.cgi/Paper/415842",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Hersbach2020",
+    "type": "article",
+    "authors": [
+      "Hersbach, Hans",
+      "Bell, Bill",
+      "Berrisford, Paul",
+      "Hirahara, Shoji",
+      "Horányi, András",
+      "Muñoz‐Sabater, Joaquín",
+      "Nicolas, Julien",
+      "Peubey, Carole",
+      "Radu, Raluca",
+      "Schepers, Dinand",
+      "Simmons, Adrian",
+      "Soci, Cornel",
+      "Abdalla, Saleh",
+      "Abellan, Xavier",
+      "Balsamo, Gianpaolo",
+      "Bechtold, Peter",
+      "Biavati, Gionata",
+      "Bidlot, Jean",
+      "Bonavita, Massimo",
+      "De Chiara, Giovanna",
+      "Dahlgren, Per",
+      "Dee, Dick",
+      "Diamantakis, Michail",
+      "Dragani, Rossana",
+      "Flemming, Johannes",
+      "Forbes, Richard",
+      "Fuentes, Manuel",
+      "Geer, Alan",
+      "Haimberger, Leo",
+      "Healy, Sean",
+      "Hogan, Robin J.",
+      "Hólm, Elías",
+      "Janisková, Marta",
+      "Keeley, Sarah",
+      "Laloyaux, Patrick",
+      "Lopez, Philippe",
+      "Lupu, Cristina",
+      "Radnoti, Gabor",
+      "de Rosnay, Patricia",
+      "Rozum, Iryna",
+      "Vamborg, Freja",
+      "Villaume, Sebastien",
+      "Thépaut, Jean‐Noël"
+    ],
+    "year": 2020,
+    "title": "The ERA5 global reanalysis",
+    "venue": "Quarterly Journal of the Royal Meteorological Society 146(730), 1999-2049",
+    "doi": "10.1002/qj.3803",
+    "url": "https://doi.org/10.1002/qj.3803",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Sobol2001",
+    "type": "journal",
+    "authors": [
+      "Sobol', I. M."
+    ],
+    "year": 2001,
+    "title": "Global sensitivity indices for nonlinear mathematical models and their Monte Carlo estimates",
+    "venue": "Mathematics and Computers in Simulation 55, 271-280",
+    "doi": "10.1016/S0378-4754(00)00270-6",
+    "url": "https://doi.org/10.1016/S0378-4754(00)00270-6",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Saltelli2010",
+    "type": "journal",
+    "authors": [
+      "Saltelli, Andrea",
+      "Annoni, Paola",
+      "Azzini, Ivano",
+      "Campolongo, Francesca",
+      "Ratto, Marco",
+      "Tarantola, Stefano"
+    ],
+    "year": 2010,
+    "title": "Variance based sensitivity analysis of model output. Design and estimator for the total sensitivity index",
+    "venue": "Computer Physics Communications 181, 259-270",
+    "doi": "10.1016/j.cpc.2009.09.018",
+    "url": "https://doi.org/10.1016/j.cpc.2009.09.018",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "NOAA2018isd",
+    "type": "report",
+    "authors": [
+      "NOAA National Centers for Environmental Information",
+      "US Air Force 14th Weather Squadron"
+    ],
+    "year": 2018,
+    "title": "Federal Climate Complex Data Documentation for Integrated Surface Data (ISD)",
+    "venue": "NOAA NCEI, Asheville, 12 January 2018",
+    "doi": null,
+    "url": "https://www.ncei.noaa.gov/pub/data/noaa/isd-format-document.pdf",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "NOAA2016readme",
+    "type": "web",
+    "authors": [
+      "NOAA National Centers for Environmental Information"
+    ],
+    "year": 2016,
+    "title": "Integrated Surface Database, readme.txt (last modified 27 October 2016)",
+    "venue": "NOAA NCEI",
+    "doi": null,
+    "url": "https://www.ncei.noaa.gov/pub/data/noaa/readme.txt",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "C3S2018",
+    "type": "dataset",
+    "authors": [
+      "Copernicus Climate Change Service"
+    ],
+    "year": 2023,
+    "title": "ERA5 hourly data on single levels from 1940 to present",
+    "venue": "Copernicus Climate Change Service (C3S) Climate Data Store (CDS)",
+    "doi": "10.24381/cds.adbb2d47",
+    "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Eyring2016",
+    "type": "article",
+    "authors": [
+      "Eyring, V.",
+      "Bony, S.",
+      "Meehl, G. A.",
+      "Senior, C. A.",
+      "Stevens, B.",
+      "Stouffer, R. J.",
+      "Taylor, K. E."
+    ],
+    "year": 2016,
+    "title": "Overview of the Coupled Model Intercomparison Project Phase 6 (CMIP6) experimental design and organization",
+    "venue": "Geoscientific Model Development 9, 1937-1958",
+    "doi": "10.5194/gmd-9-1937-2016",
+    "url": "https://doi.org/10.5194/gmd-9-1937-2016",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Krasting2018",
+    "type": "dataset",
+    "authors": [
+      "Krasting, John P.",
+      "John, Jasmin G",
+      "Blanton, Chris",
+      "McHugh, Colleen",
+      "Nikonov, Serguei",
+      "Radhakrishnan, Aparna",
+      "Rand, Kristopher",
+      "Zadeh, Niki T.",
+      "Balaji, V",
+      "Durachta, Jeff",
+      "Dupuis, Christopher",
+      "Menzel, Raymond",
+      "Robinson, Thomas",
+      "Underwood, Seth",
+      "Vahlenkamp, Hans",
+      "Dunne, Krista A.",
+      "Gauthier, Paul P. G.",
+      "Ginoux, Paul",
+      "Griffies, Stephen M.",
+      "Hallberg, Robert",
+      "Harrison, Matthew",
+      "Hurlin, William",
+      "Malyshev, Sergey",
+      "Naik, Vaishali",
+      "Paulot, Fabien",
+      "Paynter, David J",
+      "Ploshay, Jeffrey",
+      "Reichl, Brandon G",
+      "Schwarzkopf, Daniel M",
+      "Seman, Charles J",
+      "Silvers, Levi",
+      "Wyman, Bruce",
+      "Zeng, Yujin",
+      "Adcroft, Alistair",
+      "Dunne, John P.",
+      "Dussin, Raphael",
+      "Guo, Huan",
+      "He, Jian",
+      "Held, Isaac M",
+      "Horowitz, Larry W.",
+      "Lin, Pu",
+      "Milly, P.C.D",
+      "Shevliakova, Elena",
+      "Stock, Charles",
+      "Winton, Michael",
+      "Wittenberg, Andrew T.",
+      "Xie, Yuanyu",
+      "Zhao, Ming"
+    ],
+    "year": 2018,
+    "title": "NOAA-GFDL GFDL-ESM4 model output prepared for CMIP6 CMIP",
+    "venue": "Earth System Grid Federation",
+    "doi": "10.22033/ESGF/CMIP6.1407",
+    "url": "https://doi.org/10.22033/ESGF/CMIP6.1407",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "John2018",
+    "type": "dataset",
+    "authors": [
+      "John, Jasmin G",
+      "Blanton, Chris",
+      "McHugh, Colleen",
+      "Radhakrishnan, Aparna",
+      "Rand, Kristopher",
+      "Vahlenkamp, Hans",
+      "Wilson, Chandin",
+      "Zadeh, Niki T.",
+      "Dunne, John P.",
+      "Dussin, Raphael",
+      "Horowitz, Larry W.",
+      "Krasting, John P.",
+      "Lin, Pu",
+      "Malyshev, Sergey",
+      "Naik, Vaishali",
+      "Ploshay, Jeffrey",
+      "Shevliakova, Elena",
+      "Silvers, Levi",
+      "Stock, Charles",
+      "Winton, Michael",
+      "Zeng, Yujin"
+    ],
+    "year": 2018,
+    "title": "NOAA-GFDL GFDL-ESM4 model output prepared for CMIP6 ScenarioMIP",
+    "venue": "Earth System Grid Federation",
+    "doi": "10.22033/ESGF/CMIP6.1414",
+    "url": "https://doi.org/10.22033/ESGF/CMIP6.1414",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Boucher2018",
+    "type": "dataset",
+    "authors": [
+      "Boucher, Olivier",
+      "Denvil, Sébastien",
+      "Levavasseur, Guillaume",
+      "Cozic, Anne",
+      "Caubel, Arnaud",
+      "Foujols, Marie-Alice",
+      "Meurdesoif, Yann",
+      "Cadule, Patricia",
+      "Devilliers, Marion",
+      "Ghattas, Josefine",
+      "Lebas, Nicolas",
+      "Lurton, Thibaut",
+      "Mellul, Lidia",
+      "Musat, Ionela",
+      "Mignot, Juliette",
+      "Cheruy, Frédérique"
+    ],
+    "year": 2018,
+    "title": "IPSL IPSL-CM6A-LR model output prepared for CMIP6 CMIP",
+    "venue": "Earth System Grid Federation",
+    "doi": "10.22033/ESGF/CMIP6.1534",
+    "url": "https://doi.org/10.22033/ESGF/CMIP6.1534",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Boucher2019",
+    "type": "dataset",
+    "authors": [
+      "Boucher, Olivier",
+      "Denvil, Sébastien",
+      "Levavasseur, Guillaume",
+      "Cozic, Anne",
+      "Caubel, Arnaud",
+      "Foujols, Marie-Alice",
+      "Meurdesoif, Yann",
+      "Cadule, Patricia",
+      "Devilliers, Marion",
+      "Dupont, Eliott",
+      "Lurton, Thibaut"
+    ],
+    "year": 2019,
+    "title": "IPSL IPSL-CM6A-LR model output prepared for CMIP6 ScenarioMIP",
+    "venue": "Earth System Grid Federation",
+    "doi": "10.22033/ESGF/CMIP6.1532",
+    "url": "https://doi.org/10.22033/ESGF/CMIP6.1532",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Jungclaus2019",
+    "type": "dataset",
+    "authors": [
+      "Jungclaus, Johann",
+      "Bittner, Matthias",
+      "Wieners, Karl-Hermann",
+      "Wachsmann, Fabian",
+      "Schupfner, Martin",
+      "Legutke, Stephanie",
+      "Giorgetta, Marco",
+      "Reick, Christian",
+      "Gayler, Veronika",
+      "Haak, Helmuth",
+      "de Vrese, Philipp",
+      "Raddatz, Thomas",
+      "Esch, Monika",
+      "Mauritsen, Thorsten",
+      "von Storch, Jin-Song",
+      "Behrens, Jörg",
+      "Brovkin, Victor",
+      "Claussen, Martin",
+      "Crueger, Traute",
+      "Fast, Irina",
+      "Fiedler, Stephanie",
+      "Hagemann, Stefan",
+      "Hohenegger, Cathy",
+      "Jahns, Thomas",
+      "Kloster, Silvia",
+      "Kinne, Stefan",
+      "Lasslop, Gitta",
+      "Kornblueh, Luis",
+      "Marotzke, Jochem",
+      "Matei, Daniela",
+      "Meraner, Katharina",
+      "Mikolajewicz, Uwe",
+      "Modali, Kameswarrao",
+      "Müller, Wolfgang",
+      "Nabel, Julia",
+      "Notz, Dirk",
+      "Peters-von Gehlen, Karsten",
+      "Pincus, Robert",
+      "Pohlmann, Holger",
+      "Pongratz, Julia",
+      "Rast, Sebastian",
+      "Schmidt, Hauke",
+      "Schnur, Reiner",
+      "Schulzweida, Uwe",
+      "Six, Katharina",
+      "Stevens, Bjorn",
+      "Voigt, Aiko",
+      "Roeckner, Erich"
+    ],
+    "year": 2019,
+    "title": "MPI-M MPIESM1.2-HR model output prepared for CMIP6 CMIP",
+    "venue": "Earth System Grid Federation",
+    "doi": "10.22033/ESGF/CMIP6.741",
+    "url": "https://doi.org/10.22033/ESGF/CMIP6.741",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Schupfner2019",
+    "type": "dataset",
+    "authors": [
+      "Schupfner, Martin",
+      "Wieners, Karl-Hermann",
+      "Wachsmann, Fabian",
+      "Steger, Christian",
+      "Bittner, Matthias",
+      "Jungclaus, Johann",
+      "Früh, Barbara",
+      "Pankatz, Klaus",
+      "Giorgetta, Marco",
+      "Reick, Christian",
+      "Legutke, Stephanie",
+      "Esch, Monika",
+      "Gayler, Veronika",
+      "Haak, Helmuth",
+      "de Vrese, Philipp",
+      "Raddatz, Thomas",
+      "Mauritsen, Thorsten",
+      "von Storch, Jin-Song",
+      "Behrens, Jörg",
+      "Brovkin, Victor",
+      "Claussen, Martin",
+      "Crueger, Traute",
+      "Fast, Irina",
+      "Fiedler, Stephanie",
+      "Hagemann, Stefan",
+      "Hohenegger, Cathy",
+      "Jahns, Thomas",
+      "Kloster, Silvia",
+      "Kinne, Stefan",
+      "Lasslop, Gitta",
+      "Kornblueh, Luis",
+      "Marotzke, Jochem",
+      "Matei, Daniela",
+      "Meraner, Katharina",
+      "Mikolajewicz, Uwe",
+      "Modali, Kameswarrao",
+      "Müller, Wolfgang",
+      "Nabel, Julia",
+      "Notz, Dirk",
+      "Peters-von Gehlen, Karsten",
+      "Pincus, Robert",
+      "Pohlmann, Holger",
+      "Pongratz, Julia",
+      "Rast, Sebastian",
+      "Schmidt, Hauke",
+      "Schnur, Reiner",
+      "Schulzweida, Uwe",
+      "Six, Katharina",
+      "Stevens, Bjorn",
+      "Voigt, Aiko",
+      "Roeckner, Erich"
+    ],
+    "year": 2019,
+    "title": "DKRZ MPI-ESM1.2-HR model output prepared for CMIP6 ScenarioMIP",
+    "venue": "Earth System Grid Federation",
+    "doi": "10.22033/ESGF/CMIP6.2450",
+    "url": "https://doi.org/10.22033/ESGF/CMIP6.2450",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Yukimoto2019a",
+    "type": "dataset",
+    "authors": [
+      "Yukimoto, Seiji",
+      "Koshiro, Tsuyoshi",
+      "Kawai, Hideaki",
+      "Oshima, Naga",
+      "Yoshida, Kohei",
+      "Urakawa, Shogo",
+      "Tsujino, Hiroyuki",
+      "Deushi, Makoto",
+      "Tanaka, Taichu",
+      "Hosaka, Masahiro",
+      "Yoshimura, Hiromasa",
+      "Shindo, Eiki",
+      "Mizuta, Ryo",
+      "Ishii, Masayoshi",
+      "Obata, Atsushi",
+      "Adachi, Yukimasa"
+    ],
+    "year": 2019,
+    "title": "MRI MRI-ESM2.0 model output prepared for CMIP6 CMIP",
+    "venue": "Earth System Grid Federation",
+    "doi": "10.22033/ESGF/CMIP6.621",
+    "url": "https://doi.org/10.22033/ESGF/CMIP6.621",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Yukimoto2019b",
+    "type": "dataset",
+    "authors": [
+      "Yukimoto, Seiji",
+      "Koshiro, Tsuyoshi",
+      "Kawai, Hideaki",
+      "Oshima, Naga",
+      "Yoshida, Kohei",
+      "Urakawa, Shogo",
+      "Tsujino, Hiroyuki",
+      "Deushi, Makoto",
+      "Tanaka, Taichu",
+      "Hosaka, Masahiro",
+      "Yoshimura, Hiromasa",
+      "Shindo, Eiki",
+      "Mizuta, Ryo",
+      "Ishii, Masayoshi",
+      "Obata, Atsushi",
+      "Adachi, Yukimasa"
+    ],
+    "year": 2019,
+    "title": "MRI MRI-ESM2.0 model output prepared for CMIP6 ScenarioMIP",
+    "venue": "Earth System Grid Federation",
+    "doi": "10.22033/ESGF/CMIP6.638",
+    "url": "https://doi.org/10.22033/ESGF/CMIP6.638",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Tang2019",
+    "type": "dataset",
+    "authors": [
+      "Tang, Yongming",
+      "Rumbold, Steve",
+      "Ellis, Rich",
+      "Kelley, Douglas",
+      "Mulcahy, Jane",
+      "Sellar, Alistair",
+      "Walton, Jeremy",
+      "Jones, Colin"
+    ],
+    "year": 2019,
+    "title": "MOHC UKESM1.0-LL model output prepared for CMIP6 CMIP",
+    "venue": "Earth System Grid Federation",
+    "doi": "10.22033/ESGF/CMIP6.1569",
+    "url": "https://doi.org/10.22033/ESGF/CMIP6.1569",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Good2019",
+    "type": "dataset",
+    "authors": [
+      "Good, Peter",
+      "Sellar, Alistair",
+      "Tang, Yongming",
+      "Rumbold, Steve",
+      "Ellis, Rich",
+      "Kelley, Douglas",
+      "Kuhlbrodt, Till",
+      "Walton, Jeremy"
+    ],
+    "year": 2019,
+    "title": "MOHC UKESM1.0-LL model output prepared for CMIP6 ScenarioMIP",
+    "venue": "Earth System Grid Federation",
+    "doi": "10.22033/ESGF/CMIP6.1567",
+    "url": "https://doi.org/10.22033/ESGF/CMIP6.1567",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "Thrasher2021",
+    "type": "dataset",
+    "authors": [
+      "Thrasher, B.",
+      "Wang, W.",
+      "Michaelis, A.",
+      "Nemani, R."
+    ],
+    "year": 2021,
+    "title": "NEX-GDDP-CMIP6",
+    "venue": "NASA Center for Climate Simulation",
+    "doi": "10.7917/OFSG3345",
+    "url": "https://doi.org/10.7917/OFSG3345",
+    "checked_by_author": "2026-12-06"
+  },
+  {
+    "key": "PCMDInd",
+    "type": "web",
+    "authors": [
+      "Program for Climate Model Diagnosis and Intercomparison"
+    ],
+    "year": 2022,
+    "title": "CMIP6 Terms of Use, version 6.2 (12 October 2022)",
+    "venue": "Lawrence Livermore National Laboratory (accessed 2 December 2026)",
+    "doi": null,
+    "url": "https://pcmdi.llnl.gov/CMIP6/TermsOfUse/TermsOfUse6-2.html",
+    "checked_by_author": "2026-12-06"
+  }
+]

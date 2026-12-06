@@ -1,0 +1,12 @@
+name,low,high,why
+cdu_approach_des_k,2.5,5.0,"vendor CDU ratings 3-5 K, state of the art 2-4 K"
+dc_approach_des_k,4.0,10.0,archetypes 4.5-8 K; catalog rating point 10 K
+recirc_des_k,0.5,3.9,assumed 0.5-1.5 K; field data 2.8-3.9 K
+dT_air_des_k,8.0,12.0,archetype range (assumption)
+dc_beta_air_frac,0.6,0.9,"air side dominant, no sourced share"
+dc_m_air,0.5,0.65,"0.52-0.59 derived for wavy fins, 0.62 assumed"
+dc_tube_v_m_s,0.6,1.5,assumption: usual coil-tube velocities
+pg_mass_frac,0.0,0.4,water to 40 % propylene glycol
+curfew_db,0.0,10.0,night fan-sound cut
+site_offset_k,0.0,1.5,local siting / urban offset above the station-basis weather
+dT_ctrl_k,0.25,1.5,control margin below 45 degC (assumption)

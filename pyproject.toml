@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hypocaust-atlas"
+version = "0.1.0"
+description = "Hypocaust Atlas: climate limits, economics and heat reuse of warm-water liquid-cooled modular AI data centers"
+authors = [{ name = "Yazid Kaced" }]
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+  "numpy>=2.0", "pandas>=2.2", "pyarrow>=15", "pydantic>=2.6", "pyyaml>=6", "scipy>=1.12",
+  "CoolProp>=6.6", "matplotlib>=3.8", "xarray>=2024.1", "netCDF4>=1.6", "SALib>=1.5",
+  "cdsapi>=0.7", "timezonefinder>=6.5", "tzdata", "requests>=2.31", "h5py>=3.10", "numcodecs>=0.12",
+]
+# Versions used for the Phase 1 results (27 Nov 2026): numpy 2.5.5, pandas 3.1.1, scipy 1.18.1,
+# CoolProp 8.1.0, pydantic 2.14.4, pyarrow 26.0.1, xarray 2026.9.0, h5py 3.16.0, SALib 1.5.1
+# (sensitivity.py patches one SALib helper that pandas 3 refuses), matplotlib 3.11.2, numcodecs 0.17.1.
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "mypy>=1.8", "types-PyYAML", "types-requests"]
+# pipelines/aqueduct_bws.py only (basin lookup of the hubs; versions used: geopandas 1.2.0,
+# pyogrio 0.13.0, shapely 2.2.0, pyproj 3.8.0, openpyxl for the data dictionary)
+aqueduct = ["geopandas>=1.0", "pyogrio>=0.9", "shapely>=2.0", "pyproj>=3.6", "openpyxl>=3.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

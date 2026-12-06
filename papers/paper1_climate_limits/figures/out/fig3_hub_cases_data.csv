@@ -1,0 +1,919 @@
+hub,case,mode,label,basis,p90_year,aeh_p90year_h,aeh_median_h,aeh_max_h
+amsterdam,A_water,dry,A,station,2022,14.00,2.50,33.00
+ashburn,A_water,dry,A,station,2002,451.00,287.00,579.00
+cairo,A_water,dry,A,station,2016,1618.00,1494.00,1765.00
+cheyenne,A_water,dry,A,station,2006,384.00,325.00,568.00
+chicago,A_water,dry,A,station,2011,424.00,258.00,744.00
+columbus,A_water,dry,A,station,2011,398.00,206.00,534.00
+dallas,A_water,dry,A,station,2022,1715.00,1196.00,2085.00
+dubai,A_water,dry,A,station,2012,4173.00,4221.50,4431.00
+dublin,A_water,dry,A,station,2000,0.00,0.00,0.00
+frankfurt,A_water,dry,A,station,2015,173.00,59.00,202.00
+hyderabad,A_water,dry,A,station,2003,2164.00,2085.50,2625.00
+johannesburg,A_water,dry,A,station,2018,588.00,260.00,719.00
+johor,A_water,dry,A,station,2014,1522.00,1397.50,1816.00
+london,A_water,dry,A,station,2003,36.00,7.50,64.00
+lulea,A_water,dry,A,station,2000,0.00,0.00,4.00
+madrid,A_water,dry,A,station,2015,800.00,725.00,869.00
+marseille,A_water,dry,A,station,2022,509.00,183.00,509.00
+milan,A_water,dry,A,station,2023,324.00,245.50,679.00
+montreal,A_water,dry,A,station,2018,78.00,27.00,110.00
+mumbai,A_water,dry,A,station,2002,2198.00,1955.00,2388.00
+olkaria,A_water,dry,A,era5land,2000,69.00,28.50,146.00
+paris,A_water,dry,A,station,2020,122.00,44.00,137.00
+phoenix,A_water,dry,A,station,2023,2951.00,2882.50,3356.00
+queretaro,A_water,dry,A,station,2025,458.00,368.00,931.00
+riyadh,A_water,dry,A,station,2010,3767.00,3601.00,3842.00
+saltlake,A_water,dry,A,station,2003,957.00,934.50,1076.00
+santiago,A_water,dry,A,station,2015,356.00,191.50,468.00
+saopaulo,A_water,dry,A,station,2023,283.00,186.50,501.00
+singapore,A_water,dry,A,station,2025,1592.00,1149.50,1753.00
+southholland,A_water,dry,A,station,2018,25.00,3.00,31.00
+stockholm,A_water,dry,A,station,2000,0.00,0.00,35.00
+sydney,A_water,dry,A,station,2009,102.00,67.50,138.00
+tokyo,A_water,dry,A,station,2024,517.00,231.50,572.00
+zurich,A_water,dry,A,station,2023,117.00,52.00,254.00
+amsterdam,B_water,dry,B,station,2022,5.00,0.00,14.00
+ashburn,B_water,dry,B,station,2002,149.00,62.50,203.00
+cairo,B_water,dry,B,station,2016,764.00,710.50,965.00
+cheyenne,B_water,dry,B,station,2006,121.00,82.50,208.00
+chicago,B_water,dry,B,station,2011,156.00,42.50,352.00
+columbus,B_water,dry,B,station,2011,101.00,18.50,192.00
+dallas,B_water,dry,B,station,2022,910.00,524.00,1243.00
+dubai,B_water,dry,B,station,2012,2938.00,2944.50,3096.00
+dublin,B_water,dry,B,station,2000,0.00,0.00,0.00
+frankfurt,B_water,dry,B,station,2015,74.00,8.00,102.00
+hyderabad,B_water,dry,B,station,2003,1114.00,911.00,1343.00
+johannesburg,B_water,dry,B,station,2018,135.00,19.00,148.00
+johor,B_water,dry,B,station,2014,278.00,120.50,309.00
+london,B_water,dry,B,station,2003,8.00,0.00,22.00
+lulea,B_water,dry,B,station,2000,0.00,0.00,0.00
+madrid,B_water,dry,B,station,2015,437.00,332.00,528.00
+marseille,B_water,dry,B,station,2022,151.00,14.50,174.00
+milan,B_water,dry,B,station,2023,89.00,39.00,263.00
+montreal,B_water,dry,B,station,2018,11.00,0.00,17.00
+mumbai,B_water,dry,B,station,2002,542.00,378.00,695.00
+olkaria,B_water,dry,B,era5land,2000,0.00,0.00,3.00
+paris,B_water,dry,B,station,2020,53.00,9.00,76.00
+phoenix,B_water,dry,B,station,2023,2197.00,2026.00,2538.00
+queretaro,B_water,dry,B,station,2025,96.00,43.00,296.00
+riyadh,B_water,dry,B,station,2010,2780.00,2652.00,2895.00
+saltlake,B_water,dry,B,station,2003,555.00,448.50,615.00
+santiago,B_water,dry,B,station,2015,55.00,16.00,116.00
+saopaulo,B_water,dry,B,station,2023,67.00,10.50,125.00
+singapore,B_water,dry,B,station,2025,102.00,20.00,105.00
+southholland,B_water,dry,B,station,2018,12.00,0.00,12.00
+stockholm,B_water,dry,B,station,2000,0.00,0.00,0.00
+sydney,B_water,dry,B,station,2009,42.00,21.00,62.00
+tokyo,B_water,dry,B,station,2024,132.00,51.00,203.00
+zurich,B_water,dry,B,station,2023,34.00,3.50,101.00
+amsterdam,C_water,dry,C,station,2022,0.00,0.00,0.00
+ashburn,C_water,dry,C,station,2002,8.00,1.00,33.00
+cairo,C_water,dry,C,station,2016,223.00,142.50,354.00
+cheyenne,C_water,dry,C,station,2006,18.00,0.00,25.00
+chicago,C_water,dry,C,station,2011,27.00,0.00,101.00
+columbus,C_water,dry,C,station,2011,8.00,0.00,34.00
+dallas,C_water,dry,C,station,2022,363.00,98.50,604.00
+dubai,C_water,dry,C,station,2012,1672.00,1553.00,1750.00
+dublin,C_water,dry,C,station,2000,0.00,0.00,0.00
+frankfurt,C_water,dry,C,station,2015,19.00,0.00,33.00
+hyderabad,C_water,dry,C,station,2003,605.00,405.50,687.00
+johannesburg,C_water,dry,C,station,2018,2.00,0.00,14.00
+johor,C_water,dry,C,station,2014,0.00,0.00,1.00
+london,C_water,dry,C,station,2003,0.00,0.00,10.00
+lulea,C_water,dry,C,station,2000,0.00,0.00,0.00
+madrid,C_water,dry,C,station,2015,185.00,68.50,229.00
+marseille,C_water,dry,C,station,2022,10.00,0.00,22.00
+milan,C_water,dry,C,station,2023,14.00,0.00,52.00
+montreal,C_water,dry,C,station,2018,0.00,0.00,0.00
+mumbai,C_water,dry,C,station,2002,34.00,22.00,69.00
+olkaria,C_water,dry,C,era5land,2000,0.00,0.00,0.00
+paris,C_water,dry,C,station,2020,10.00,0.00,25.00
+phoenix,C_water,dry,C,station,2023,1358.00,1222.00,1661.00
+queretaro,C_water,dry,C,station,2025,5.00,0.00,59.00
+riyadh,C_water,dry,C,station,2010,1957.00,1849.00,2039.00
+saltlake,C_water,dry,C,station,2003,250.00,139.50,256.00
+santiago,C_water,dry,C,station,2015,2.00,0.00,5.00
+saopaulo,C_water,dry,C,station,2023,2.00,0.00,11.00
+singapore,C_water,dry,C,station,2025,0.00,0.00,0.00
+southholland,C_water,dry,C,station,2018,0.00,0.00,5.00
+stockholm,C_water,dry,C,station,2000,0.00,0.00,0.00
+sydney,C_water,dry,C,station,2009,8.00,1.50,21.00
+tokyo,C_water,dry,C,station,2024,4.00,0.00,35.00
+zurich,C_water,dry,C,station,2023,3.00,0.00,4.00
+amsterdam,B_catalog_dc,dry,"B
+DC 10 °C",station,2022,35.00,10.00,55.00
+ashburn,B_catalog_dc,dry,"B
+DC 10 °C",station,2002,563.00,407.50,703.00
+cairo,B_catalog_dc,dry,"B
+DC 10 °C",station,2016,1939.00,1776.50,2089.00
+cheyenne,B_catalog_dc,dry,"B
+DC 10 °C",station,2006,453.00,397.50,663.00
+chicago,B_catalog_dc,dry,"B
+DC 10 °C",station,2011,555.00,361.50,910.00
+columbus,B_catalog_dc,dry,"B
+DC 10 °C",station,2011,515.00,304.00,675.00
+dallas,B_catalog_dc,dry,"B
+DC 10 °C",station,2022,1998.00,1419.00,2350.00
+dubai,B_catalog_dc,dry,"B
+DC 10 °C",station,2012,4552.00,4580.00,4814.00
+dublin,B_catalog_dc,dry,"B
+DC 10 °C",station,2000,0.00,0.00,4.00
+frankfurt,B_catalog_dc,dry,"B
+DC 10 °C",station,2015,218.00,95.00,258.00
+hyderabad,B_catalog_dc,dry,"B
+DC 10 °C",station,2003,2705.00,2648.50,3191.00
+johannesburg,B_catalog_dc,dry,"B
+DC 10 °C",station,2018,768.00,414.00,940.00
+johor,B_catalog_dc,dry,"B
+DC 10 °C",station,2014,2027.00,1964.50,2361.00
+london,B_catalog_dc,dry,"B
+DC 10 °C",station,2003,55.00,14.00,85.00
+lulea,B_catalog_dc,dry,"B
+DC 10 °C",station,2000,0.00,0.00,14.00
+madrid,B_catalog_dc,dry,"B
+DC 10 °C",station,2015,937.00,865.00,1011.00
+marseille,B_catalog_dc,dry,"B
+DC 10 °C",station,2022,707.00,281.50,707.00
+milan,B_catalog_dc,dry,"B
+DC 10 °C",station,2023,461.00,369.00,832.00
+montreal,B_catalog_dc,dry,"B
+DC 10 °C",station,2018,108.00,51.50,175.00
+mumbai,B_catalog_dc,dry,"B
+DC 10 °C",station,2002,3275.00,2900.50,3419.00
+olkaria,B_catalog_dc,dry,"B
+DC 10 °C",era5land,2000,156.00,70.00,279.00
+paris,B_catalog_dc,dry,"B
+DC 10 °C",station,2020,152.00,66.00,166.00
+phoenix,B_catalog_dc,dry,"B
+DC 10 °C",station,2023,3180.00,3126.50,3557.00
+queretaro,B_catalog_dc,dry,"B
+DC 10 °C",station,2025,632.00,516.50,1161.00
+riyadh,B_catalog_dc,dry,"B
+DC 10 °C",station,2010,4082.00,3873.00,4115.00
+saltlake,B_catalog_dc,dry,"B
+DC 10 °C",station,2003,1106.00,1078.50,1234.00
+santiago,B_catalog_dc,dry,"B
+DC 10 °C",station,2015,477.00,316.00,621.00
+saopaulo,B_catalog_dc,dry,"B
+DC 10 °C",station,2023,424.00,307.00,656.00
+singapore,B_catalog_dc,dry,"B
+DC 10 °C",station,2025,2352.00,1866.00,2578.00
+southholland,B_catalog_dc,dry,"B
+DC 10 °C",station,2018,28.00,7.00,55.00
+stockholm,B_catalog_dc,dry,"B
+DC 10 °C",station,2000,0.00,3.00,67.00
+sydney,B_catalog_dc,dry,"B
+DC 10 °C",station,2009,146.00,90.00,182.00
+tokyo,B_catalog_dc,dry,"B
+DC 10 °C",station,2024,696.00,332.50,732.00
+zurich,B_catalog_dc,dry,"B
+DC 10 °C",station,2023,163.00,72.50,331.00
+amsterdam,B_recirc_layout,dry,"B
+layout",station,2022,10.00,2.00,26.00
+ashburn,B_recirc_layout,dry,"B
+layout",station,2002,379.00,227.50,493.00
+cairo,B_recirc_layout,dry,"B
+layout",station,2016,1458.00,1349.00,1599.00
+cheyenne,B_recirc_layout,dry,"B
+layout",station,2006,329.00,283.00,514.00
+chicago,B_recirc_layout,dry,"B
+layout",station,2011,364.00,214.00,654.00
+columbus,B_recirc_layout,dry,"B
+layout",station,2011,339.00,162.50,477.00
+dallas,B_recirc_layout,dry,"B
+layout",station,2022,1540.00,1051.50,1909.00
+dubai,B_recirc_layout,dry,"B
+layout",station,2012,3983.00,4027.50,4232.00
+dublin,B_recirc_layout,dry,"B
+layout",station,2000,0.00,0.00,0.00
+frankfurt,B_recirc_layout,dry,"B
+layout",station,2015,162.00,49.00,176.00
+hyderabad,B_recirc_layout,dry,"B
+layout",station,2003,1959.00,1872.50,2425.00
+johannesburg,B_recirc_layout,dry,"B
+layout",station,2018,496.00,196.50,588.00
+johor,B_recirc_layout,dry,"B
+layout",station,2014,1295.00,1128.00,1528.00
+london,B_recirc_layout,dry,"B
+layout",station,2003,31.00,5.00,58.00
+lulea,B_recirc_layout,dry,"B
+layout",station,2000,0.00,0.00,0.00
+madrid,B_recirc_layout,dry,"B
+layout",station,2015,750.00,669.00,811.00
+marseille,B_recirc_layout,dry,"B
+layout",station,2022,451.00,141.00,451.00
+milan,B_recirc_layout,dry,"B
+layout",station,2023,279.00,188.00,617.00
+montreal,B_recirc_layout,dry,"B
+layout",station,2018,64.00,19.00,89.00
+mumbai,B_recirc_layout,dry,"B
+layout",station,2002,1830.00,1613.00,2006.00
+olkaria,B_recirc_layout,dry,"B
+layout",era5land,2000,43.00,9.00,92.00
+paris,B_recirc_layout,dry,"B
+layout",station,2020,113.00,36.50,128.00
+phoenix,B_recirc_layout,dry,"B
+layout",station,2023,2847.00,2773.50,3249.00
+queretaro,B_recirc_layout,dry,"B
+layout",station,2025,401.00,295.00,803.00
+riyadh,B_recirc_layout,dry,"B
+layout",station,2010,3627.00,3437.50,3695.00
+saltlake,B_recirc_layout,dry,"B
+layout",station,2003,878.00,855.00,995.00
+santiago,B_recirc_layout,dry,"B
+layout",station,2015,291.00,139.00,405.00
+saopaulo,B_recirc_layout,dry,"B
+layout",station,2023,244.00,138.50,428.00
+singapore,B_recirc_layout,dry,"B
+layout",station,2025,1289.00,824.00,1372.00
+southholland,B_recirc_layout,dry,"B
+layout",station,2018,22.00,2.00,24.00
+stockholm,B_recirc_layout,dry,"B
+layout",station,2000,0.00,0.00,17.00
+sydney,B_recirc_layout,dry,"B
+layout",station,2009,88.00,55.50,117.00
+tokyo,B_recirc_layout,dry,"B
+layout",station,2024,457.00,192.50,501.00
+zurich,B_recirc_layout,dry,"B
+layout",station,2023,96.00,40.00,217.00
+amsterdam,B_pg35,dry,"B
+PG 35",station,2022,16.00,3.00,34.00
+ashburn,B_pg35,dry,"B
+PG 35",station,2002,454.00,294.00,584.00
+cairo,B_pg35,dry,"B
+PG 35",station,2016,1604.00,1487.00,1757.00
+cheyenne,B_pg35,dry,"B
+PG 35",station,2006,324.00,278.00,509.00
+chicago,B_pg35,dry,"B
+PG 35",station,2011,424.00,259.00,744.00
+columbus,B_pg35,dry,"B
+PG 35",station,2011,388.00,204.00,531.00
+dallas,B_pg35,dry,"B
+PG 35",station,2022,1714.00,1200.00,2085.00
+dubai,B_pg35,dry,"B
+PG 35",station,2012,4188.00,4236.00,4446.00
+dublin,B_pg35,dry,"B
+PG 35",station,2000,0.00,0.00,0.00
+frankfurt,B_pg35,dry,"B
+PG 35",station,2015,173.00,59.50,202.00
+hyderabad,B_pg35,dry,"B
+PG 35",station,2003,2114.00,2036.00,2588.00
+johannesburg,B_pg35,dry,"B
+PG 35",station,2018,511.00,210.00,609.00
+johor,B_pg35,dry,"B
+PG 35",station,2014,1536.00,1413.00,1841.00
+london,B_pg35,dry,"B
+PG 35",station,2003,37.00,7.50,65.00
+lulea,B_pg35,dry,"B
+PG 35",station,2000,0.00,0.00,5.00
+madrid,B_pg35,dry,"B
+PG 35",station,2015,782.00,708.00,851.00
+marseille,B_pg35,dry,"B
+PG 35",station,2022,512.00,186.00,512.00
+milan,B_pg35,dry,"B
+PG 35",station,2023,328.00,245.50,682.00
+montreal,B_pg35,dry,"B
+PG 35",station,2018,79.00,27.50,113.00
+mumbai,B_pg35,dry,"B
+PG 35",station,2002,2230.00,1989.50,2429.00
+olkaria,B_pg35,dry,"B
+PG 35",era5land,2000,37.00,6.50,84.00
+paris,B_pg35,dry,"B
+PG 35",station,2020,122.00,44.50,138.00
+phoenix,B_pg35,dry,"B
+PG 35",station,2023,2936.00,2863.50,3347.00
+queretaro,B_pg35,dry,"B
+PG 35",station,2025,387.00,280.00,771.00
+riyadh,B_pg35,dry,"B
+PG 35",station,2010,3734.00,3552.00,3805.00
+saltlake,B_pg35,dry,"B
+PG 35",station,2003,905.00,879.50,1017.00
+santiago,B_pg35,dry,"B
+PG 35",station,2015,339.00,175.50,447.00
+saopaulo,B_pg35,dry,"B
+PG 35",station,2023,268.00,170.50,476.00
+singapore,B_pg35,dry,"B
+PG 35",station,2025,1612.00,1173.00,1791.00
+southholland,B_pg35,dry,"B
+PG 35",station,2018,25.00,3.50,33.00
+stockholm,B_pg35,dry,"B
+PG 35",station,2000,0.00,0.00,35.00
+sydney,B_pg35,dry,"B
+PG 35",station,2009,102.00,67.50,139.00
+tokyo,B_pg35,dry,"B
+PG 35",station,2024,520.00,234.50,577.00
+zurich,B_pg35,dry,"B
+PG 35",station,2023,113.00,48.50,247.00
+amsterdam,B_eg35,dry,"B
+EG 35",station,2022,9.00,1.00,25.00
+ashburn,B_eg35,dry,"B
+EG 35",station,2002,351.00,207.50,461.00
+cairo,B_eg35,dry,"B
+EG 35",station,2016,1397.00,1280.50,1526.00
+cheyenne,B_eg35,dry,"B
+EG 35",station,2006,260.00,220.50,415.00
+chicago,B_eg35,dry,"B
+EG 35",station,2011,339.00,187.50,624.00
+columbus,B_eg35,dry,"B
+EG 35",station,2011,309.00,139.00,428.00
+dallas,B_eg35,dry,"B
+EG 35",station,2022,1462.00,980.00,1827.00
+dubai,B_eg35,dry,"B
+EG 35",station,2012,3892.00,3949.00,4138.00
+dublin,B_eg35,dry,"B
+EG 35",station,2000,0.00,0.00,0.00
+frankfurt,B_eg35,dry,"B
+EG 35",station,2015,148.00,42.50,166.00
+hyderabad,B_eg35,dry,"B
+EG 35",station,2003,1768.00,1668.50,2221.00
+johannesburg,B_eg35,dry,"B
+EG 35",station,2018,399.00,129.50,417.00
+johor,B_eg35,dry,"B
+EG 35",station,2014,1188.00,1009.50,1386.00
+london,B_eg35,dry,"B
+EG 35",station,2003,30.00,3.50,56.00
+lulea,B_eg35,dry,"B
+EG 35",station,2000,0.00,0.00,0.00
+madrid,B_eg35,dry,"B
+EG 35",station,2015,690.00,614.00,765.00
+marseille,B_eg35,dry,"B
+EG 35",station,2022,423.00,117.50,423.00
+milan,B_eg35,dry,"B
+EG 35",station,2023,255.00,167.00,581.00
+montreal,B_eg35,dry,"B
+EG 35",station,2018,55.00,15.00,82.00
+mumbai,B_eg35,dry,"B
+EG 35",station,2002,1672.00,1479.50,1842.00
+olkaria,B_eg35,dry,"B
+EG 35",era5land,2000,12.00,0.50,45.00
+paris,B_eg35,dry,"B
+EG 35",station,2020,111.00,33.50,123.00
+phoenix,B_eg35,dry,"B
+EG 35",station,2023,2759.00,2682.00,3161.00
+queretaro,B_eg35,dry,"B
+EG 35",station,2025,278.00,183.50,590.00
+riyadh,B_eg35,dry,"B
+EG 35",station,2010,3463.00,3309.00,3562.00
+saltlake,B_eg35,dry,"B
+EG 35",station,2003,795.00,759.00,902.00
+santiago,B_eg35,dry,"B
+EG 35",station,2015,238.00,102.50,355.00
+saopaulo,B_eg35,dry,"B
+EG 35",station,2023,206.00,98.50,360.00
+singapore,B_eg35,dry,"B
+EG 35",station,2025,1143.00,715.00,1227.00
+southholland,B_eg35,dry,"B
+EG 35",station,2018,20.00,0.50,23.00
+stockholm,B_eg35,dry,"B
+EG 35",station,2000,0.00,0.00,12.00
+sydney,B_eg35,dry,"B
+EG 35",station,2009,77.00,50.50,108.00
+tokyo,B_eg35,dry,"B
+EG 35",station,2024,418.00,173.50,467.00
+zurich,B_eg35,dry,"B
+EG 35",station,2023,84.00,32.00,196.00
+amsterdam,B_suburban,dry,"B
+suburb",station,2022,8.00,0.00,21.00
+ashburn,B_suburban,dry,"B
+suburb",station,2002,233.00,104.00,317.00
+cairo,B_suburban,dry,"B
+suburb",station,2016,1099.00,1012.00,1309.00
+cheyenne,B_suburban,dry,"B
+suburb",station,2006,201.00,153.00,317.00
+chicago,B_suburban,dry,"B
+suburb",station,2011,250.00,105.00,512.00
+columbus,B_suburban,dry,"B
+suburb",station,2011,189.00,63.50,317.00
+dallas,B_suburban,dry,"B
+suburb",station,2022,1254.00,789.50,1661.00
+dubai,B_suburban,dry,"B
+suburb",station,2012,3627.00,3703.50,3853.00
+dublin,B_suburban,dry,"B
+suburb",station,2000,0.00,0.00,0.00
+frankfurt,B_suburban,dry,"B
+suburb",station,2015,105.00,18.00,127.00
+hyderabad,B_suburban,dry,"B
+suburb",station,2003,1435.00,1240.50,1777.00
+johannesburg,B_suburban,dry,"B
+suburb",station,2018,257.00,58.00,263.00
+johor,B_suburban,dry,"B
+suburb",station,2014,631.00,433.50,726.00
+london,B_suburban,dry,"B
+suburb",station,2003,13.00,0.00,38.00
+lulea,B_suburban,dry,"B
+suburb",station,2000,0.00,0.00,0.00
+madrid,B_suburban,dry,"B
+suburb",station,2015,578.00,500.50,663.00
+marseille,B_suburban,dry,"B
+suburb",station,2022,285.00,42.50,285.00
+milan,B_suburban,dry,"B
+suburb",station,2023,173.00,90.00,448.00
+montreal,B_suburban,dry,"B
+suburb",station,2018,25.00,2.50,46.00
+mumbai,B_suburban,dry,"B
+suburb",station,2002,942.00,798.50,1165.00
+olkaria,B_suburban,dry,"B
+suburb",era5land,2000,0.00,0.00,10.00
+paris,B_suburban,dry,"B
+suburb",station,2020,84.00,16.50,103.00
+phoenix,B_suburban,dry,"B
+suburb",station,2023,2573.00,2500.00,3025.00
+queretaro,B_suburban,dry,"B
+suburb",station,2025,167.00,87.50,409.00
+riyadh,B_suburban,dry,"B
+suburb",station,2010,3290.00,3135.00,3398.00
+saltlake,B_suburban,dry,"B
+suburb",station,2003,700.00,612.00,767.00
+santiago,B_suburban,dry,"B
+suburb",station,2015,110.00,34.50,215.00
+saopaulo,B_suburban,dry,"B
+suburb",station,2023,115.00,28.50,199.00
+singapore,B_suburban,dry,"B
+suburb",station,2025,456.00,182.50,465.00
+southholland,B_suburban,dry,"B
+suburb",station,2018,16.00,0.00,16.00
+stockholm,B_suburban,dry,"B
+suburb",station,2000,0.00,0.00,1.00
+sydney,B_suburban,dry,"B
+suburb",station,2009,54.00,34.00,84.00
+tokyo,B_suburban,dry,"B
+suburb",station,2024,248.00,101.50,311.00
+zurich,B_suburban,dry,"B
+suburb",station,2023,54.00,10.00,141.00
+amsterdam,B_dense_urban,dry,"B
+urban",station,2022,10.00,0.00,25.00
+ashburn,B_dense_urban,dry,"B
+urban",station,2002,343.00,178.50,440.00
+cairo,B_dense_urban,dry,"B
+urban",station,2016,1410.00,1312.00,1613.00
+cheyenne,B_dense_urban,dry,"B
+urban",station,2006,255.00,206.00,388.00
+chicago,B_dense_urban,dry,"B
+urban",station,2011,361.00,174.50,669.00
+columbus,B_dense_urban,dry,"B
+urban",station,2011,303.00,121.50,448.00
+dallas,B_dense_urban,dry,"B
+urban",station,2022,1605.00,1042.50,1993.00
+dubai,B_dense_urban,dry,"B
+urban",station,2012,4110.00,4201.50,4373.00
+dublin,B_dense_urban,dry,"B
+urban",station,2000,0.00,0.00,0.00
+frankfurt,B_dense_urban,dry,"B
+urban",station,2015,142.00,37.00,170.00
+hyderabad,B_dense_urban,dry,"B
+urban",station,2003,1890.00,1711.50,2335.00
+johannesburg,B_dense_urban,dry,"B
+urban",station,2018,354.00,103.00,377.00
+johor,B_dense_urban,dry,"B
+urban",station,2014,1008.00,802.50,1169.00
+london,B_dense_urban,dry,"B
+urban",station,2003,27.00,2.00,52.00
+lulea,B_dense_urban,dry,"B
+urban",station,2000,0.00,0.00,0.00
+madrid,B_dense_urban,dry,"B
+urban",station,2015,726.00,642.50,804.00
+marseille,B_dense_urban,dry,"B
+urban",station,2022,397.00,91.50,397.00
+milan,B_dense_urban,dry,"B
+urban",station,2023,263.00,154.50,598.00
+montreal,B_dense_urban,dry,"B
+urban",station,2018,51.00,10.00,73.00
+mumbai,B_dense_urban,dry,"B
+urban",station,2002,1742.00,1413.50,1922.00
+olkaria,B_dense_urban,dry,"B
+urban",era5land,2000,1.00,0.00,32.00
+paris,B_dense_urban,dry,"B
+urban",station,2020,109.00,33.00,132.00
+phoenix,B_dense_urban,dry,"B
+urban",station,2023,2876.00,2824.50,3322.00
+queretaro,B_dense_urban,dry,"B
+urban",station,2025,250.00,155.00,550.00
+riyadh,B_dense_urban,dry,"B
+urban",station,2010,3684.00,3528.50,3809.00
+saltlake,B_dense_urban,dry,"B
+urban",station,2003,830.00,773.00,919.00
+santiago,B_dense_urban,dry,"B
+urban",station,2015,201.00,78.00,312.00
+saopaulo,B_dense_urban,dry,"B
+urban",station,2023,170.00,69.50,306.00
+singapore,B_dense_urban,dry,"B
+urban",station,2025,981.00,533.00,1109.00
+southholland,B_dense_urban,dry,"B
+urban",station,2018,24.00,0.00,24.00
+stockholm,B_dense_urban,dry,"B
+urban",station,2000,0.00,0.00,6.00
+sydney,B_dense_urban,dry,"B
+urban",station,2009,72.00,45.00,108.00
+tokyo,B_dense_urban,dry,"B
+urban",station,2024,364.00,145.00,422.00
+zurich,B_dense_urban,dry,"B
+urban",station,2023,84.00,24.00,185.00
+amsterdam,B_curfew5,dry,"B
+night 5",station,2022,5.00,0.00,14.00
+ashburn,B_curfew5,dry,"B
+night 5",station,2002,149.00,62.50,208.00
+cairo,B_curfew5,dry,"B
+night 5",station,2016,778.00,717.50,1036.00
+cheyenne,B_curfew5,dry,"B
+night 5",station,2006,121.00,82.50,208.00
+chicago,B_curfew5,dry,"B
+night 5",station,2011,173.00,44.50,401.00
+columbus,B_curfew5,dry,"B
+night 5",station,2011,105.00,18.50,201.00
+dallas,B_curfew5,dry,"B
+night 5",station,2022,1078.00,594.50,1519.00
+dubai,B_curfew5,dry,"B
+night 5",station,2012,3334.00,3376.00,3516.00
+dublin,B_curfew5,dry,"B
+night 5",station,2000,0.00,0.00,0.00
+frankfurt,B_curfew5,dry,"B
+night 5",station,2015,75.00,8.00,105.00
+hyderabad,B_curfew5,dry,"B
+night 5",station,2003,1226.00,974.00,1393.00
+johannesburg,B_curfew5,dry,"B
+night 5",station,2018,135.00,19.00,148.00
+johor,B_curfew5,dry,"B
+night 5",station,2014,278.00,120.50,309.00
+london,B_curfew5,dry,"B
+night 5",station,2003,8.00,0.00,22.00
+lulea,B_curfew5,dry,"B
+night 5",station,2000,0.00,0.00,0.00
+madrid,B_curfew5,dry,"B
+night 5",station,2015,492.00,358.00,587.00
+marseille,B_curfew5,dry,"B
+night 5",station,2022,155.00,14.50,187.00
+milan,B_curfew5,dry,"B
+night 5",station,2023,93.00,40.00,278.00
+montreal,B_curfew5,dry,"B
+night 5",station,2018,11.00,0.00,17.00
+mumbai,B_curfew5,dry,"B
+night 5",station,2002,546.00,384.50,724.00
+olkaria,B_curfew5,dry,"B
+night 5",era5land,2000,0.00,0.00,3.00
+paris,B_curfew5,dry,"B
+night 5",station,2020,54.00,9.00,79.00
+phoenix,B_curfew5,dry,"B
+night 5",station,2023,2372.00,2281.00,2809.00
+queretaro,B_curfew5,dry,"B
+night 5",station,2025,96.00,43.00,296.00
+riyadh,B_curfew5,dry,"B
+night 5",station,2010,3123.00,2993.50,3221.00
+saltlake,B_curfew5,dry,"B
+night 5",station,2003,585.00,461.00,650.00
+santiago,B_curfew5,dry,"B
+night 5",station,2015,55.00,16.00,116.00
+saopaulo,B_curfew5,dry,"B
+night 5",station,2023,67.00,10.50,125.00
+singapore,B_curfew5,dry,"B
+night 5",station,2025,105.00,20.00,105.00
+southholland,B_curfew5,dry,"B
+night 5",station,2018,12.00,0.00,12.00
+stockholm,B_curfew5,dry,"B
+night 5",station,2000,0.00,0.00,0.00
+sydney,B_curfew5,dry,"B
+night 5",station,2009,42.00,21.00,63.00
+tokyo,B_curfew5,dry,"B
+night 5",station,2024,132.00,51.00,203.00
+zurich,B_curfew5,dry,"B
+night 5",station,2023,34.00,3.50,102.00
+amsterdam,B_curfew10,dry,"B
+night 10",station,2022,8.00,0.00,17.00
+ashburn,B_curfew10,dry,"B
+night 10",station,2002,165.00,69.50,244.00
+cairo,B_curfew10,dry,"B
+night 10",station,2016,964.00,893.50,1453.00
+cheyenne,B_curfew10,dry,"B
+night 10",station,2006,127.00,84.50,221.00
+chicago,B_curfew10,dry,"B
+night 10",station,2011,273.00,89.50,544.00
+columbus,B_curfew10,dry,"B
+night 10",station,2011,145.00,25.50,274.00
+dallas,B_curfew10,dry,"B
+night 10",station,2022,1389.00,846.00,1798.00
+dubai,B_curfew10,dry,"B
+night 10",station,2012,3761.00,3793.00,3943.00
+dublin,B_curfew10,dry,"B
+night 10",station,2000,0.00,0.00,0.00
+frankfurt,B_curfew10,dry,"B
+night 10",station,2015,90.00,8.50,124.00
+hyderabad,B_curfew10,dry,"B
+night 10",station,2003,1582.00,1310.50,1867.00
+johannesburg,B_curfew10,dry,"B
+night 10",station,2018,141.00,19.00,155.00
+johor,B_curfew10,dry,"B
+night 10",station,2014,278.00,121.50,319.00
+london,B_curfew10,dry,"B
+night 10",station,2003,8.00,0.00,24.00
+lulea,B_curfew10,dry,"B
+night 10",station,2000,0.00,0.00,0.00
+madrid,B_curfew10,dry,"B
+night 10",station,2015,607.00,477.00,719.00
+marseille,B_curfew10,dry,"B
+night 10",station,2022,198.00,18.00,248.00
+milan,B_curfew10,dry,"B
+night 10",station,2023,147.00,55.50,384.00
+montreal,B_curfew10,dry,"B
+night 10",station,2018,13.00,0.00,19.00
+mumbai,B_curfew10,dry,"B
+night 10",station,2002,1156.00,898.50,1443.00
+olkaria,B_curfew10,dry,"B
+night 10",era5land,2000,0.00,0.00,3.00
+paris,B_curfew10,dry,"B
+night 10",station,2020,65.00,10.00,96.00
+phoenix,B_curfew10,dry,"B
+night 10",station,2023,2665.00,2609.50,3128.00
+queretaro,B_curfew10,dry,"B
+night 10",station,2025,103.00,45.00,328.00
+riyadh,B_curfew10,dry,"B
+night 10",station,2010,3486.00,3413.00,3685.00
+saltlake,B_curfew10,dry,"B
+night 10",station,2003,737.00,609.00,878.00
+santiago,B_curfew10,dry,"B
+night 10",station,2015,55.00,16.00,117.00
+saopaulo,B_curfew10,dry,"B
+night 10",station,2023,69.00,10.50,128.00
+singapore,B_curfew10,dry,"B
+night 10",station,2025,458.00,216.00,582.00
+southholland,B_curfew10,dry,"B
+night 10",station,2018,14.00,0.00,14.00
+stockholm,B_curfew10,dry,"B
+night 10",station,2000,0.00,0.00,0.00
+sydney,B_curfew10,dry,"B
+night 10",station,2009,44.00,22.50,85.00
+tokyo,B_curfew10,dry,"B
+night 10",station,2024,172.00,51.00,236.00
+zurich,B_curfew10,dry,"B
+night 10",station,2023,38.00,3.50,119.00
+amsterdam,B_realistic,dry,"B
+realistic",station,2022,16.00,3.00,34.00
+ashburn,B_realistic,dry,"B
+realistic",station,2002,454.00,294.00,584.00
+cairo,B_realistic,dry,"B
+realistic",station,2016,764.00,710.50,965.00
+cheyenne,B_realistic,dry,"B
+realistic",station,2006,324.00,278.00,509.00
+chicago,B_realistic,dry,"B
+realistic",station,2011,424.00,259.00,744.00
+columbus,B_realistic,dry,"B
+realistic",station,2011,388.00,204.00,531.00
+dallas,B_realistic,dry,"B
+realistic",station,2022,1714.00,1200.00,2085.00
+dubai,B_realistic,dry,"B
+realistic",station,2012,2938.00,2944.50,3096.00
+dublin,B_realistic,dry,"B
+realistic",station,2000,0.00,0.00,0.00
+frankfurt,B_realistic,dry,"B
+realistic",station,2015,173.00,59.50,202.00
+hyderabad,B_realistic,dry,"B
+realistic",station,2003,1114.00,911.00,1343.00
+johannesburg,B_realistic,dry,"B
+realistic",station,2018,511.00,210.00,609.00
+johor,B_realistic,dry,"B
+realistic",station,2014,278.00,120.50,309.00
+london,B_realistic,dry,"B
+realistic",station,2003,37.00,7.50,65.00
+lulea,B_realistic,dry,"B
+realistic",station,2000,0.00,0.00,5.00
+madrid,B_realistic,dry,"B
+realistic",station,2015,782.00,708.00,851.00
+marseille,B_realistic,dry,"B
+realistic",station,2022,512.00,186.00,512.00
+milan,B_realistic,dry,"B
+realistic",station,2023,328.00,245.50,682.00
+montreal,B_realistic,dry,"B
+realistic",station,2018,79.00,27.50,113.00
+mumbai,B_realistic,dry,"B
+realistic",station,2002,542.00,378.00,695.00
+olkaria,B_realistic,dry,"B
+realistic",era5land,2000,0.00,0.00,3.00
+paris,B_realistic,dry,"B
+realistic",station,2020,122.00,44.50,138.00
+phoenix,B_realistic,dry,"B
+realistic",station,2023,2936.00,2863.50,3347.00
+queretaro,B_realistic,dry,"B
+realistic",station,2025,387.00,280.00,771.00
+riyadh,B_realistic,dry,"B
+realistic",station,2010,3734.00,3552.00,3805.00
+saltlake,B_realistic,dry,"B
+realistic",station,2003,905.00,879.50,1017.00
+santiago,B_realistic,dry,"B
+realistic",station,2015,339.00,175.50,447.00
+saopaulo,B_realistic,dry,"B
+realistic",station,2023,67.00,10.50,125.00
+singapore,B_realistic,dry,"B
+realistic",station,2025,102.00,20.00,105.00
+southholland,B_realistic,dry,"B
+realistic",station,2018,25.00,3.50,33.00
+stockholm,B_realistic,dry,"B
+realistic",station,2000,0.00,0.00,35.00
+sydney,B_realistic,dry,"B
+realistic",station,2009,42.00,21.00,62.00
+tokyo,B_realistic,dry,"B
+realistic",station,2024,520.00,234.50,577.00
+zurich,B_realistic,dry,"B
+realistic",station,2023,113.00,48.50,247.00
+amsterdam,B_ro_misting,ad,"B
+mist",station,2022,0.00,0.00,0.00
+ashburn,B_ro_misting,ad,"B
+mist",station,2002,0.00,0.00,0.00
+cairo,B_ro_misting,ad,"B
+mist",station,2016,0.00,0.00,0.00
+cheyenne,B_ro_misting,ad,"B
+mist",station,2006,0.00,0.00,0.00
+chicago,B_ro_misting,ad,"B
+mist",station,2011,0.00,0.00,0.00
+columbus,B_ro_misting,ad,"B
+mist",station,2011,0.00,0.00,0.00
+dallas,B_ro_misting,ad,"B
+mist",station,2022,0.00,0.00,0.00
+dubai,B_ro_misting,ad,"B
+mist",station,2012,0.00,0.00,14.00
+dublin,B_ro_misting,ad,"B
+mist",station,2000,0.00,0.00,0.00
+frankfurt,B_ro_misting,ad,"B
+mist",station,2015,0.00,0.00,0.00
+hyderabad,B_ro_misting,ad,"B
+mist",station,2003,0.00,0.00,0.00
+johannesburg,B_ro_misting,ad,"B
+mist",station,2018,0.00,0.00,0.00
+johor,B_ro_misting,ad,"B
+mist",station,2014,0.00,0.00,0.00
+london,B_ro_misting,ad,"B
+mist",station,2003,0.00,0.00,0.00
+lulea,B_ro_misting,ad,"B
+mist",station,2000,0.00,0.00,0.00
+madrid,B_ro_misting,ad,"B
+mist",station,2015,0.00,0.00,0.00
+marseille,B_ro_misting,ad,"B
+mist",station,2022,0.00,0.00,0.00
+milan,B_ro_misting,ad,"B
+mist",station,2023,0.00,0.00,0.00
+montreal,B_ro_misting,ad,"B
+mist",station,2018,0.00,0.00,0.00
+mumbai,B_ro_misting,ad,"B
+mist",station,2002,0.00,0.00,0.00
+olkaria,B_ro_misting,ad,"B
+mist",era5land,2000,0.00,0.00,0.00
+paris,B_ro_misting,ad,"B
+mist",station,2020,0.00,0.00,0.00
+phoenix,B_ro_misting,ad,"B
+mist",station,2023,0.00,0.00,0.00
+queretaro,B_ro_misting,ad,"B
+mist",station,2025,0.00,0.00,0.00
+riyadh,B_ro_misting,ad,"B
+mist",station,2010,0.00,0.00,0.00
+saltlake,B_ro_misting,ad,"B
+mist",station,2003,0.00,0.00,0.00
+santiago,B_ro_misting,ad,"B
+mist",station,2015,0.00,0.00,0.00
+saopaulo,B_ro_misting,ad,"B
+mist",station,2023,0.00,0.00,0.00
+singapore,B_ro_misting,ad,"B
+mist",station,2025,0.00,0.00,0.00
+southholland,B_ro_misting,ad,"B
+mist",station,2018,0.00,0.00,0.00
+stockholm,B_ro_misting,ad,"B
+mist",station,2000,0.00,0.00,0.00
+sydney,B_ro_misting,ad,"B
+mist",station,2009,0.00,0.00,0.00
+tokyo,B_ro_misting,ad,"B
+mist",station,2024,0.00,0.00,0.00
+zurich,B_ro_misting,ad,"B
+mist",station,2023,0.00,0.00,0.00
+amsterdam,B_wetted_pad,ad,"B
+pad",station,2022,0.00,0.00,0.00
+ashburn,B_wetted_pad,ad,"B
+pad",station,2002,0.00,0.00,0.00
+cairo,B_wetted_pad,ad,"B
+pad",station,2016,0.00,0.00,0.00
+cheyenne,B_wetted_pad,ad,"B
+pad",station,2006,0.00,0.00,0.00
+chicago,B_wetted_pad,ad,"B
+pad",station,2011,0.00,0.00,0.00
+columbus,B_wetted_pad,ad,"B
+pad",station,2011,0.00,0.00,0.00
+dallas,B_wetted_pad,ad,"B
+pad",station,2022,0.00,0.00,0.00
+dubai,B_wetted_pad,ad,"B
+pad",station,2012,0.00,0.00,2.00
+dublin,B_wetted_pad,ad,"B
+pad",station,2000,0.00,0.00,0.00
+frankfurt,B_wetted_pad,ad,"B
+pad",station,2015,0.00,0.00,0.00
+hyderabad,B_wetted_pad,ad,"B
+pad",station,2003,0.00,0.00,0.00
+johannesburg,B_wetted_pad,ad,"B
+pad",station,2018,0.00,0.00,0.00
+johor,B_wetted_pad,ad,"B
+pad",station,2014,0.00,0.00,0.00
+london,B_wetted_pad,ad,"B
+pad",station,2003,0.00,0.00,0.00
+lulea,B_wetted_pad,ad,"B
+pad",station,2000,0.00,0.00,0.00
+madrid,B_wetted_pad,ad,"B
+pad",station,2015,0.00,0.00,0.00
+marseille,B_wetted_pad,ad,"B
+pad",station,2022,0.00,0.00,0.00
+milan,B_wetted_pad,ad,"B
+pad",station,2023,0.00,0.00,0.00
+montreal,B_wetted_pad,ad,"B
+pad",station,2018,0.00,0.00,0.00
+mumbai,B_wetted_pad,ad,"B
+pad",station,2002,0.00,0.00,0.00
+olkaria,B_wetted_pad,ad,"B
+pad",era5land,2000,0.00,0.00,0.00
+paris,B_wetted_pad,ad,"B
+pad",station,2020,0.00,0.00,0.00
+phoenix,B_wetted_pad,ad,"B
+pad",station,2023,0.00,0.00,0.00
+queretaro,B_wetted_pad,ad,"B
+pad",station,2025,0.00,0.00,0.00
+riyadh,B_wetted_pad,ad,"B
+pad",station,2010,0.00,0.00,0.00
+saltlake,B_wetted_pad,ad,"B
+pad",station,2003,0.00,0.00,0.00
+santiago,B_wetted_pad,ad,"B
+pad",station,2015,0.00,0.00,0.00
+saopaulo,B_wetted_pad,ad,"B
+pad",station,2023,0.00,0.00,0.00
+singapore,B_wetted_pad,ad,"B
+pad",station,2025,0.00,0.00,0.00
+southholland,B_wetted_pad,ad,"B
+pad",station,2018,0.00,0.00,0.00
+stockholm,B_wetted_pad,ad,"B
+pad",station,2000,0.00,0.00,0.00
+sydney,B_wetted_pad,ad,"B
+pad",station,2009,0.00,0.00,0.00
+tokyo,B_wetted_pad,ad,"B
+pad",station,2024,0.00,0.00,0.00
+zurich,B_wetted_pad,ad,"B
+pad",station,2023,0.00,0.00,0.00
+amsterdam,C_wetted_pad,ad,"C
+pad",station,2022,0.00,0.00,0.00
+ashburn,C_wetted_pad,ad,"C
+pad",station,2002,0.00,0.00,0.00
+cairo,C_wetted_pad,ad,"C
+pad",station,2016,0.00,0.00,0.00
+cheyenne,C_wetted_pad,ad,"C
+pad",station,2006,0.00,0.00,0.00
+chicago,C_wetted_pad,ad,"C
+pad",station,2011,0.00,0.00,0.00
+columbus,C_wetted_pad,ad,"C
+pad",station,2011,0.00,0.00,0.00
+dallas,C_wetted_pad,ad,"C
+pad",station,2022,0.00,0.00,0.00
+dubai,C_wetted_pad,ad,"C
+pad",station,2012,0.00,0.00,0.00
+dublin,C_wetted_pad,ad,"C
+pad",station,2000,0.00,0.00,0.00
+frankfurt,C_wetted_pad,ad,"C
+pad",station,2015,0.00,0.00,0.00
+hyderabad,C_wetted_pad,ad,"C
+pad",station,2003,0.00,0.00,0.00
+johannesburg,C_wetted_pad,ad,"C
+pad",station,2018,0.00,0.00,0.00
+johor,C_wetted_pad,ad,"C
+pad",station,2014,0.00,0.00,0.00
+london,C_wetted_pad,ad,"C
+pad",station,2003,0.00,0.00,0.00
+lulea,C_wetted_pad,ad,"C
+pad",station,2000,0.00,0.00,0.00
+madrid,C_wetted_pad,ad,"C
+pad",station,2015,0.00,0.00,0.00
+marseille,C_wetted_pad,ad,"C
+pad",station,2022,0.00,0.00,0.00
+milan,C_wetted_pad,ad,"C
+pad",station,2023,0.00,0.00,0.00
+montreal,C_wetted_pad,ad,"C
+pad",station,2018,0.00,0.00,0.00
+mumbai,C_wetted_pad,ad,"C
+pad",station,2002,0.00,0.00,0.00
+olkaria,C_wetted_pad,ad,"C
+pad",era5land,2000,0.00,0.00,0.00
+paris,C_wetted_pad,ad,"C
+pad",station,2020,0.00,0.00,0.00
+phoenix,C_wetted_pad,ad,"C
+pad",station,2023,0.00,0.00,0.00
+queretaro,C_wetted_pad,ad,"C
+pad",station,2025,0.00,0.00,0.00
+riyadh,C_wetted_pad,ad,"C
+pad",station,2010,0.00,0.00,0.00
+saltlake,C_wetted_pad,ad,"C
+pad",station,2003,0.00,0.00,0.00
+santiago,C_wetted_pad,ad,"C
+pad",station,2015,0.00,0.00,0.00
+saopaulo,C_wetted_pad,ad,"C
+pad",station,2023,0.00,0.00,0.00
+singapore,C_wetted_pad,ad,"C
+pad",station,2025,0.00,0.00,0.00
+southholland,C_wetted_pad,ad,"C
+pad",station,2018,0.00,0.00,0.00
+stockholm,C_wetted_pad,ad,"C
+pad",station,2000,0.00,0.00,0.00
+sydney,C_wetted_pad,ad,"C
+pad",station,2009,0.00,0.00,0.00
+tokyo,C_wetted_pad,ad,"C
+pad",station,2024,0.00,0.00,0.00
+zurich,C_wetted_pad,ad,"C
+pad",station,2023,0.00,0.00,0.00

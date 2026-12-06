@@ -1,0 +1,47 @@
+{
+ "B_water": {},
+ "A_water": {
+  "archetype": "A_compact"
+ },
+ "C_water": {
+  "archetype": "C_oversized"
+ },
+ "B_pg35": {
+  "fws_fluid": "pg35"
+ },
+ "B_eg35": {
+  "fws_fluid": "eg35"
+ },
+ "B_suburban": {
+  "uhi_class": "suburban"
+ },
+ "B_dense_urban": {
+  "uhi_class": "dense_urban"
+ },
+ "B_curfew5": {
+  "curfew_db": "5.0"
+ },
+ "B_curfew10": {
+  "curfew_db": "10.0"
+ },
+ "B_ro_misting": {
+  "adiabatic": "AdiabaticMode.RO_MISTING"
+ },
+ "B_wetted_pad": {
+  "adiabatic": "AdiabaticMode.WETTED_PAD"
+ },
+ "C_wetted_pad": {
+  "archetype": "C_oversized",
+  "adiabatic": "AdiabaticMode.WETTED_PAD"
+ },
+ "B_catalog_dc": {
+  "overrides": "{'dc_approach_des_k': 10.0}"
+ },
+ "B_recirc_layout": {
+  "overrides": "{'recirc_des_k': 3.5}"
+ },
+ "B_realistic": "water if Tmin > 0 degC else pg35; no UHI offset",
+ "B_realistic_pad": "B_realistic with a wetted pad",
+ "C_realistic_pad": "C with the realistic fluid and a wetted pad",
+ "_bases": "era5land (raw) and station (ERA5-Land quantile-mapped to the ISD station)"
+}

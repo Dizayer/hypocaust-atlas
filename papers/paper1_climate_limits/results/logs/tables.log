@@ -1,0 +1,8 @@
+.\papers\paper1_climate_limits\tables.py:123: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  c = pd.read_csv(f).fillna("")
+.\papers\paper1_climate_limits\tables.py:98: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  c = pd.read_csv(f).fillna("")
+written .\papers\paper1_climate_limits\results\tables\table1.md
+written .\papers\paper1_climate_limits\results\tables\table2.md
+written .\papers\paper1_climate_limits\results\tables\table3.md
+written .\papers\paper1_climate_limits\results\tables\table4.md

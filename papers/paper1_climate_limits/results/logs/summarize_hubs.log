@@ -1,0 +1,114 @@
+             hub     basis  p90_year  t_wb_max_c  t_wb_max_obs_c  aeh_B_median_h  aeh_B_p90_h  aeh_Bpad_p90_h  chp_Bpad_p90_days  water_Bpad_p90_l_per_mwh class_B class_C class_B_observed_check class_B_final
+0          lulea   station      2000        22.8            22.5               0            0               0                  0                       0.0       I       I                      I             I
+1         dublin   station      2000        21.8            21.6               0            0               0                  0                       0.0       I       I                      I             I
+2         london   station      2003        24.5            24.4               0            8               0                  0                       0.3    II-B       I                   II-B          II-B
+3      amsterdam   station      2022        25.2            25.4               0            5               0                  0                       0.1    II-A       I                   II-A          II-A
+4          paris   station      2020        24.9            24.7               6           53               0                  0                       2.6    II-A    II-A                   II-A          II-A
+5      frankfurt   station      2015        26.1            24.2               6           74               0                  0                       4.3    II-B    II-B                   II-B          II-B
+6         zurich   station      2023        25.3            24.8               3           34               0                  0                       1.2    II-A    II-A                   II-A          II-A
+7          milan   station      2023        28.5            26.5              51           89               0                  0                       3.9    II-A    II-A                   II-A          II-A
+8         madrid   station      2015        23.6            22.1             338          437               0                  0                      28.7    II-B    II-B                   II-B          II-B
+9      marseille   station      2022        25.5            26.3              17          151               0                  0                       5.0    II-B    II-B                   II-B          II-B
+10       ashburn   station      2002        27.5            27.1              72          149               0                  0                       5.3    II-A    II-A                   II-A          II-A
+11      columbus   station      2011        28.2            29.3              26          101               0                  0                       3.9    II-A    II-A                   II-A          II-A
+12        dallas   station      2022        28.7            28.5             574          910               0                  0                      60.1    II-B    II-B                   II-B          II-B
+13       phoenix   station      2023        26.1            25.5            1955         2197               0                  0                     237.6    II-B    II-B                   II-B          II-B
+14      saltlake   station      2003        20.9            22.0             500          555               0                  0                      37.3    II-B    II-B                   II-B          II-B
+15      cheyenne   station      2006        19.6            20.7              98          121               0                  0                       4.8    II-B    II-B                   II-B          II-B
+16      montreal   station      2018        27.3            26.8               0           11               0                  0                       0.3    II-A       I                   II-A          II-A
+17     queretaro   station      2025        20.7            21.7              65           96               0                  0                       3.2    II-B    II-B                   II-B          II-B
+18      santiago   station      2015        21.5            21.2              17           55               0                  0                       1.6    II-B       I                   II-B          II-B
+19      saopaulo   station      2023        24.4            27.0              14           67               0                  0                       2.3    II-A       I                   II-A          II-A
+20        riyadh   station      2010        25.2            25.8            2559         2780               0                  0                     346.2    II-B    II-B                   II-B          II-B
+21         dubai   station      2012        32.4            32.5            2860         2938               0                  0                     278.4    II-B    II-B                   II-B          II-B
+22         cairo   station      2016        27.2            28.1             723          764               0                  0                      45.1    II-B    II-B                   II-B          II-B
+23  johannesburg   station      2018        22.4             NaN              22          135               0                  0                       4.1    II-B       I                    NaN          II-B
+24        mumbai   station      2002        29.9            31.0             435          542               0                  0                      20.4    II-A    II-A                   II-A          II-A
+25     hyderabad   station      2003        28.2             NaN             848         1114               0                  0                     101.4    II-B    II-B                    NaN          II-B
+26     singapore   station      2025        29.3            30.0              21          102               0                  0                       2.1    II-A       I                   II-A          II-A
+27         johor   station      2014        30.1            30.5             129          278               0                  0                       7.0    II-A       I                   II-A          II-A
+28         tokyo   station      2024        29.0            29.2              44          132               0                  0                       4.3    II-A    II-A                   II-A          II-A
+29        sydney   station      2009        26.1            26.7              25           42               0                  0                       2.5    II-B    II-B                   II-B          II-B
+30     stockholm   station      2000        22.9            23.4               0            0               0                  0                       0.0       I       I                      I             I
+31  southholland   station      2018        25.0            25.0               0           12               0                  0                       0.5    II-A       I                   II-A          II-A
+32       chicago   station      2011        28.7            28.3              44          156               0                  0                       7.1    II-B    II-B                   II-B          II-B
+33       olkaria  era5land      2000        19.4             NaN               0            0               0                  0                       0.0       I       I                    NaN             I
+final classes over the 30 hubs:
+class_B_final
+II-B    16
+II-A    12
+I        2
+heat-reuse sites: [{'hub': 'stockholm', 'class_B_final': 'I'}, {'hub': 'southholland', 'class_B_final': 'II-A'}, {'hub': 'chicago', 'class_B_final': 'II-B'}, {'hub': 'olkaria', 'class_B_final': 'I'}]
+             hub fluid_realistic  aeh_R_p90_h  aeh_Rpad_p90_h  water_Rpad_p90_l_per_mwh class_R class_R_observed_check class_R_final class_B_final
+0          lulea            pg35            0               0                       0.0       I                      I             I             I
+1         dublin            pg35            0               0                       0.0       I                      I             I             I
+2         london            pg35           37               0                       2.0    II-B                   II-B          II-B          II-B
+3      amsterdam            pg35           16               0                       0.8    II-A                   II-A          II-A          II-A
+4          paris            pg35          122               0                       9.0    II-A                   II-A          II-A          II-A
+5      frankfurt            pg35          173               0                      12.9    II-B                   II-B          II-B          II-B
+6         zurich            pg35          113               0                       6.0    II-A                   II-A          II-A          II-A
+7          milan            pg35          328               0                      18.7    II-A                   II-A          II-A          II-A
+8         madrid            pg35          782               0                      68.1    II-B                   II-B          II-B          II-B
+9      marseille            pg35          512               0                      29.2    II-B                   II-B          II-B          II-B
+10       ashburn            pg35          454               0                      26.4    II-A                   II-A          II-A          II-A
+11      columbus            pg35          388               0                      21.0    II-A                   II-A          II-A          II-A
+12        dallas            pg35         1714               0                     150.0    II-B                   II-B          II-B          II-B
+13       phoenix            pg35         2936               0                     405.5    II-B                   II-B          II-B          II-B
+14      saltlake            pg35          905               0                      80.3    II-B                   II-B          II-B          II-B
+15      cheyenne            pg35          324               0                      17.9    II-B                   II-B          II-B          II-B
+16      montreal            pg35           79               0                       3.5    II-A                   II-A          II-A          II-A
+17     queretaro            pg35          387               0                      16.7    II-B                   II-B          II-B          II-B
+18      santiago            pg35          339               0                      14.1    II-B                   II-B          II-B          II-B
+19      saopaulo           water           67               0                       2.3    II-A                   II-A          II-A          II-A
+20        riyadh            pg35         3734               0                     551.9    II-B                   II-B          II-B          II-B
+21         dubai           water         2938               0                     278.4    II-B                   II-B          II-B          II-B
+22         cairo           water          764               0                      45.1    II-B                   II-B          II-B          II-B
+23  johannesburg            pg35          511               0                      24.1    II-B                    NaN          II-B          II-B
+24        mumbai           water          542               0                      20.4    II-A                   II-A          II-A          II-A
+25     hyderabad           water         1114               0                     101.4    II-B                    NaN          II-B          II-B
+26     singapore           water          102               0                       2.1    II-A                   II-A          II-A          II-A
+27         johor           water          278               0                       7.0    II-A                   II-A          II-A          II-A
+28         tokyo            pg35          520               0                      28.4    II-A                   II-A          II-A          II-A
+29        sydney           water           42               0                       2.5    II-B                   II-B          II-B          II-B
+30     stockholm            pg35            0               0                       0.0       I                      I             I             I
+31  southholland            pg35           25               0                       1.8    II-A                   II-A          II-A          II-A
+32       chicago            pg35          424               2                      27.2    II-B                   II-B          II-B          II-B
+33       olkaria           water            0               0                       0.0       I                    NaN             I             I
+      hub  aeh_Bpad_obs_p90_h  aeh_Bpad_obs_max_h  ptdf_Bpad_obs_max_pct
+21  dubai                 1.0                12.0               4.754024
+II-B by volume: 3 by basin: 17 basin only: 14
+hub
+amsterdam       {'I': 0.88, 'II-A': 0.12}
+ashburn         {'II-A': 0.92, 'I': 0.08}
+cairo                       {'II-B': 1.0}
+cheyenne                    {'II-B': 1.0}
+chicago         {'II-B': 0.96, 'I': 0.04}
+columbus        {'II-A': 0.69, 'I': 0.31}
+dallas                      {'II-B': 1.0}
+dubai                       {'II-B': 1.0}
+dublin                         {'I': 1.0}
+frankfurt       {'II-B': 0.69, 'I': 0.31}
+hyderabad                   {'II-B': 1.0}
+johannesburg    {'II-B': 0.77, 'I': 0.23}
+johor           {'II-A': 0.96, 'I': 0.04}
+london          {'I': 0.69, 'II-B': 0.31}
+lulea                          {'I': 1.0}
+madrid                      {'II-B': 1.0}
+marseille       {'II-B': 0.81, 'I': 0.19}
+milan           {'II-A': 0.88, 'I': 0.12}
+montreal        {'I': 0.77, 'II-A': 0.23}
+mumbai                      {'II-A': 1.0}
+olkaria                        {'I': 1.0}
+paris           {'II-A': 0.73, 'I': 0.27}
+phoenix                     {'II-B': 1.0}
+queretaro       {'II-B': 0.96, 'I': 0.04}
+riyadh                      {'II-B': 1.0}
+saltlake                    {'II-B': 1.0}
+santiago        {'II-B': 0.92, 'I': 0.08}
+saopaulo        {'II-A': 0.69, 'I': 0.31}
+singapore       {'II-A': 0.77, 'I': 0.23}
+southholland    {'I': 0.77, 'II-A': 0.23}
+stockholm                      {'I': 1.0}
+sydney          {'II-B': 0.96, 'I': 0.04}
+tokyo           {'II-A': 0.88, 'I': 0.12}
+zurich          {'II-A': 0.54, 'I': 0.46}
